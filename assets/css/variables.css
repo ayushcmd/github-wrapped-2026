@@ -1,0 +1,118 @@
+/**
+ * GitHub Wrapped 2026 - Galaxy Glass Design Tokens
+ * Editorial GitHub hierarchy × deep-space obsidian canvas × transparent glassmorphism
+ */
+
+:root {
+  /* System font stacks - zero external latency */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* Disciplined type scale */
+  --text-2xs: 0.6875rem;   /* 11px */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.8125rem;    /* 13px */
+  --text-base: 0.9375rem;  /* 15px */
+  --text-md: 1.0625rem;    /* 17px */
+  --text-lg: 1.25rem;      /* 20px */
+  --text-xl: 1.5rem;       /* 24px */
+  --text-2xl: 1.875rem;    /* 30px */
+  --text-3xl: 2.35rem;     /* 37.6px */
+  --text-4xl: 3.15rem;     /* 50.4px */
+
+  /* Leading & weights */
+  --leading-none: 1;
+  --leading-tight: 1.15;
+  --leading-snug: 1.35;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.65;
+
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+
+  /* Spacing rhythm */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Layout */
+  --container-max: 1320px;
+  --nav-height: 58px;
+
+  /* Radii */
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 18px;
+  --radius-full: 9999px;
+
+  /* Obsidian deep-space palette (never white) */
+  --bg-void: #03050a;
+  --bg-deep: #060911;
+  --bg-elevated: #0b101b;
+
+  /* Dynamic transparent glassmorphism */
+  --glass-bg: rgba(10, 14, 23, 0.36);
+  --glass-bg-strong: rgba(10, 14, 23, 0.56);
+  --glass-bg-hover: rgba(16, 22, 35, 0.48);
+  --glass-bg-nav: rgba(6, 9, 17, 0.52);
+  --glass-border: rgba(255, 255, 255, 0.085);
+  --glass-border-hover: rgba(255, 255, 255, 0.19);
+  --glass-border-subtle: rgba(255, 255, 255, 0.055);
+  --glass-blur: 18px;
+  --glass-blur-heavy: 24px;
+  --glass-inset: inset 0 1px 0 0 rgba(255, 255, 255, 0.09);
+
+  /* Typography colors */
+  --text-primary: #eef3f9;
+  --text-secondary: #98a4b5;
+  --text-tertiary: #667387;
+  --text-muted: #4b5566;
+
+  /* Restrained accent tokens */
+  --accent-emerald: #3fb950;
+  --accent-emerald-soft: rgba(63, 185, 80, 0.14);
+  --accent-blue: #58a6ff;
+  --accent-blue-soft: rgba(88, 166, 255, 0.13);
+  --accent-slate: #94a3b8;
+  --accent-amber: #d29922;
+  --accent-amber-soft: rgba(210, 153, 34, 0.13);
+  --accent-rose: #d96b7c;
+  --accent-rose-soft: rgba(217, 107, 124, 0.13);
+  --accent-iris: #9b8ce8;
+
+  /* Heatmap intensity levels (dark-space emerald) */
+  --heat-0: rgba(255, 255, 255, 0.045);
+  --heat-1: rgba(27, 94, 48, 0.72);
+  --heat-2: rgba(38, 134, 65, 0.80);
+  --heat-3: rgba(52, 174, 79, 0.88);
+  --heat-4: rgba(74, 214, 103, 0.96);
+
+  /* Shadows */
+  --shadow-glass: 0 10px 36px rgba(0, 0, 0, 0.42);
+  --shadow-glass-hover: 0 16px 44px rgba(0, 0, 0, 0.54);
+
+  /* Transitions */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 150ms var(--ease);
+  --t-norm: 260ms var(--ease);
+  --t-slow: 420ms var(--ease);
+
+  /* Z-layers */
+  --z-canvas: 0;
+  --z-base: 10;
+  --z-header: 100;
+  --z-drawer: 200;
+  --z-tooltip: 300;
+}

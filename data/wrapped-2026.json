@@ -1,0 +1,5088 @@
+{
+  "meta": {
+    "year": 2026,
+    "generatedAt": "2027-01-01T04:36:00.787Z",
+    "timezone": "IST (UTC+05:30)",
+    "includesPrivateStats": true,
+    "privateReposAnonymized": true
+  },
+  "profile": {
+    "login": "ayushcmd",
+    "name": "Ayush Raj",
+    "bio": "Undergrade @ IIT Patna '28 ⚡ Python | ML | Web Dev | Cloud |\r\nBuilding projects that matter  ",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/252997256?u=7e3693168b5528bc492091e50ff9b4becc7e72c5&v=4",
+    "url": "https://github.com/ayushcmd",
+    "createdAt": "2026-01-05T06:24:43Z",
+    "followers": 56,
+    "following": 12,
+    "totalOwnedRepos": 61
+  },
+  "totals": {
+    "contributions": 3439,
+    "commits": 1523,
+    "timedCommitsParsed": 1268,
+    "pullRequests": 309,
+    "issues": 109,
+    "reviews": 195,
+    "repositoriesCreated": 47,
+    "restrictedContributions": 1238,
+    "activeDays": 225,
+    "silentDays": 140,
+    "totalDays": 365,
+    "activeRate": 61.6,
+    "avgPerActiveDay": 15.3,
+    "avgPerCalendarDay": 9.4,
+    "activeRepos2026": 60,
+    "publicReposActive": 56,
+    "privateReposActive": 4
+  },
+  "archetype": {
+    "title": "Streak Architect",
+    "tag": "RELENTLESS",
+    "description": "Locked in a 133-day unbroken run in 2026. Missed days were personal offenses."
+  },
+  "streaks": {
+    "longestStreak": {
+      "start": "2026-03-13",
+      "end": "2026-07-23",
+      "length": 133,
+      "totalContributions": 595
+    },
+    "currentStreak": 73,
+    "topStreaks": [
+      {
+        "start": "2026-03-13",
+        "end": "2026-07-23",
+        "length": 133,
+        "totalContributions": 595
+      },
+      {
+        "start": "2026-10-20",
+        "end": "2026-12-31",
+        "length": 73,
+        "totalContributions": 2759
+      },
+      {
+        "start": "2026-03-05",
+        "end": "2026-03-11",
+        "length": 7,
+        "totalContributions": 60
+      },
+      {
+        "start": "2026-02-07",
+        "end": "2026-02-08",
+        "length": 2,
+        "totalContributions": 11
+      }
+    ],
+    "longestSilentGap": {
+      "start": "2026-01-06",
+      "end": "2026-02-06",
+      "length": 32
+    },
+    "topSilentGaps": [
+      {
+        "start": "2026-01-06",
+        "end": "2026-02-06",
+        "length": 32
+      },
+      {
+        "start": "2026-09-14",
+        "end": "2026-10-09",
+        "length": 26
+      },
+      {
+        "start": "2026-02-09",
+        "end": "2026-03-04",
+        "length": 24
+      },
+      {
+        "start": "2026-08-13",
+        "end": "2026-08-29",
+        "length": 17
+      }
+    ]
+  },
+  "extremes": {
+    "peakDay": {
+      "date": "2026-12-04",
+      "dayOfYear": 338,
+      "month": 11,
+      "weekday": 5,
+      "count": 169,
+      "commits": 89,
+      "additions": 14838,
+      "deletions": 2610
+    },
+    "topDays": [
+      {
+        "date": "2026-12-04",
+        "dayOfYear": 338,
+        "month": 11,
+        "weekday": 5,
+        "count": 169,
+        "commits": 89,
+        "additions": 14838,
+        "deletions": 2610
+      },
+      {
+        "date": "2026-12-03",
+        "dayOfYear": 337,
+        "month": 11,
+        "weekday": 4,
+        "count": 161,
+        "commits": 59,
+        "additions": 9939,
+        "deletions": 4384
+      },
+      {
+        "date": "2026-11-30",
+        "dayOfYear": 334,
+        "month": 10,
+        "weekday": 1,
+        "count": 141,
+        "commits": 38,
+        "additions": 16737,
+        "deletions": 1688
+      },
+      {
+        "date": "2026-12-06",
+        "dayOfYear": 340,
+        "month": 11,
+        "weekday": 0,
+        "count": 139,
+        "commits": 25,
+        "additions": 2288,
+        "deletions": 644
+      },
+      {
+        "date": "2026-12-02",
+        "dayOfYear": 336,
+        "month": 11,
+        "weekday": 3,
+        "count": 128,
+        "commits": 37,
+        "additions": 7438,
+        "deletions": 2131
+      }
+    ],
+    "busiestMonth": {
+      "index": 10,
+      "label": "Nov",
+      "days": 30,
+      "contributions": 1336,
+      "activeDays": 30,
+      "silentDays": 0,
+      "commits": 395,
+      "additions": 295430,
+      "deletions": 27039,
+      "net": 268391,
+      "peakDay": {
+        "date": "2026-11-30",
+        "count": 141
+      }
+    },
+    "quietestMonth": {
+      "index": 0,
+      "label": "Jan",
+      "days": 31,
+      "contributions": 1,
+      "activeDays": 1,
+      "silentDays": 30,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "net": 0,
+      "peakDay": {
+        "date": "2026-01-05",
+        "count": 1
+      }
+    },
+    "busiestWeekday": {
+      "index": 0,
+      "label": "Sunday",
+      "short": "Sun",
+      "contributions": 620,
+      "avgContributions": 11.92,
+      "activeDays": 35,
+      "totalDays": 52
+    },
+    "quietestWeekday": {
+      "index": 5,
+      "label": "Friday",
+      "short": "Fri",
+      "contributions": 359,
+      "avgContributions": 6.9,
+      "activeDays": 30,
+      "totalDays": 52
+    },
+    "peakHour": {
+      "hour": 9,
+      "label": "09:00",
+      "commits": 156,
+      "additions": 65291,
+      "deletions": 7891
+    },
+    "weekdayContributions": 2363,
+    "weekendContributions": 1076,
+    "weekendShare": 31
+  },
+  "loc": {
+    "additions": 1907676,
+    "deletions": 1307954,
+    "net": 599722,
+    "totalChurn": 3215630,
+    "deletionRatio": 0.69,
+    "filesChanged": 25184,
+    "avgPerCommit": 2536,
+    "largestCommit": {
+      "date": "2026-03-10",
+      "additions": 1243420,
+      "deletions": 0,
+      "total": 1243420,
+      "filesChanged": 8499
+    },
+    "sizeBuckets": {
+      "tiny": 374,
+      "small": 192,
+      "medium": 293,
+      "large": 293,
+      "massive": 116
+    }
+  },
+  "timeOfDay": {
+    "lateNightCommits": 111,
+    "lateNightShare": 9,
+    "earlyBirdCommits": 197,
+    "workdayCommits": 715,
+    "eveningCommits": 239,
+    "hourly": [
+      {
+        "hour": 0,
+        "label": "00:00",
+        "commits": 14,
+        "additions": 470,
+        "deletions": 433
+      },
+      {
+        "hour": 1,
+        "label": "01:00",
+        "commits": 38,
+        "additions": 1200,
+        "deletions": 1069
+      },
+      {
+        "hour": 2,
+        "label": "02:00",
+        "commits": 12,
+        "additions": 501,
+        "deletions": 502
+      },
+      {
+        "hour": 3,
+        "label": "03:00",
+        "commits": 5,
+        "additions": 490,
+        "deletions": 445
+      },
+      {
+        "hour": 4,
+        "label": "04:00",
+        "commits": 6,
+        "additions": 685,
+        "deletions": 637
+      },
+      {
+        "hour": 5,
+        "label": "05:00",
+        "commits": 4,
+        "additions": 349,
+        "deletions": 319
+      },
+      {
+        "hour": 6,
+        "label": "06:00",
+        "commits": 24,
+        "additions": 50530,
+        "deletions": 1854
+      },
+      {
+        "hour": 7,
+        "label": "07:00",
+        "commits": 60,
+        "additions": 57084,
+        "deletions": 4815
+      },
+      {
+        "hour": 8,
+        "label": "08:00",
+        "commits": 109,
+        "additions": 1276002,
+        "deletions": 3696
+      },
+      {
+        "hour": 9,
+        "label": "09:00",
+        "commits": 156,
+        "additions": 65291,
+        "deletions": 7891
+      },
+      {
+        "hour": 10,
+        "label": "10:00",
+        "commits": 99,
+        "additions": 21882,
+        "deletions": 3654
+      },
+      {
+        "hour": 11,
+        "label": "11:00",
+        "commits": 87,
+        "additions": 34759,
+        "deletions": 8655
+      },
+      {
+        "hour": 12,
+        "label": "12:00",
+        "commits": 80,
+        "additions": 26634,
+        "deletions": 4482
+      },
+      {
+        "hour": 13,
+        "label": "13:00",
+        "commits": 70,
+        "additions": 156408,
+        "deletions": 5175
+      },
+      {
+        "hour": 14,
+        "label": "14:00",
+        "commits": 50,
+        "additions": 14224,
+        "deletions": 2124
+      },
+      {
+        "hour": 15,
+        "label": "15:00",
+        "commits": 76,
+        "additions": 41424,
+        "deletions": 3718
+      },
+      {
+        "hour": 16,
+        "label": "16:00",
+        "commits": 61,
+        "additions": 32739,
+        "deletions": 4953
+      },
+      {
+        "hour": 17,
+        "label": "17:00",
+        "commits": 36,
+        "additions": 24562,
+        "deletions": 2266
+      },
+      {
+        "hour": 18,
+        "label": "18:00",
+        "commits": 83,
+        "additions": 16224,
+        "deletions": 4892
+      },
+      {
+        "hour": 19,
+        "label": "19:00",
+        "commits": 58,
+        "additions": 38729,
+        "deletions": 1239014
+      },
+      {
+        "hour": 20,
+        "label": "20:00",
+        "commits": 54,
+        "additions": 12959,
+        "deletions": 3355
+      },
+      {
+        "hour": 21,
+        "label": "21:00",
+        "commits": 44,
+        "additions": 21749,
+        "deletions": 2782
+      },
+      {
+        "hour": 22,
+        "label": "22:00",
+        "commits": 30,
+        "additions": 11348,
+        "deletions": 534
+      },
+      {
+        "hour": 23,
+        "label": "23:00",
+        "commits": 12,
+        "additions": 1433,
+        "deletions": 689
+      }
+    ],
+    "weekdays": [
+      {
+        "index": 0,
+        "label": "Sunday",
+        "short": "Sun",
+        "contributions": 620,
+        "avgContributions": 11.92,
+        "activeDays": 35,
+        "totalDays": 52
+      },
+      {
+        "index": 1,
+        "label": "Monday",
+        "short": "Mon",
+        "contributions": 506,
+        "avgContributions": 9.73,
+        "activeDays": 32,
+        "totalDays": 52
+      },
+      {
+        "index": 2,
+        "label": "Tuesday",
+        "short": "Tue",
+        "contributions": 547,
+        "avgContributions": 10.52,
+        "activeDays": 31,
+        "totalDays": 52
+      },
+      {
+        "index": 3,
+        "label": "Wednesday",
+        "short": "Wed",
+        "contributions": 558,
+        "avgContributions": 10.73,
+        "activeDays": 33,
+        "totalDays": 52
+      },
+      {
+        "index": 4,
+        "label": "Thursday",
+        "short": "Thu",
+        "contributions": 393,
+        "avgContributions": 7.42,
+        "activeDays": 32,
+        "totalDays": 53
+      },
+      {
+        "index": 5,
+        "label": "Friday",
+        "short": "Fri",
+        "contributions": 359,
+        "avgContributions": 6.9,
+        "activeDays": 30,
+        "totalDays": 52
+      },
+      {
+        "index": 6,
+        "label": "Saturday",
+        "short": "Sat",
+        "contributions": 456,
+        "avgContributions": 8.77,
+        "activeDays": 32,
+        "totalDays": 52
+      }
+    ],
+    "punchcard": [
+      [
+        1,
+        5,
+        0,
+        1,
+        0,
+        3,
+        3,
+        13,
+        22,
+        20,
+        25,
+        3,
+        12,
+        10,
+        5,
+        3,
+        4,
+        3,
+        5,
+        0,
+        4,
+        4,
+        3,
+        3
+      ],
+      [
+        1,
+        6,
+        0,
+        1,
+        0,
+        0,
+        8,
+        2,
+        2,
+        8,
+        14,
+        6,
+        4,
+        5,
+        3,
+        2,
+        14,
+        13,
+        16,
+        7,
+        6,
+        5,
+        17,
+        1
+      ],
+      [
+        2,
+        3,
+        2,
+        1,
+        1,
+        0,
+        3,
+        14,
+        28,
+        25,
+        11,
+        16,
+        12,
+        13,
+        8,
+        16,
+        25,
+        4,
+        6,
+        11,
+        15,
+        17,
+        3,
+        0
+      ],
+      [
+        3,
+        5,
+        3,
+        0,
+        3,
+        0,
+        1,
+        1,
+        21,
+        16,
+        9,
+        16,
+        7,
+        23,
+        20,
+        28,
+        8,
+        5,
+        4,
+        3,
+        7,
+        13,
+        4,
+        1
+      ],
+      [
+        1,
+        6,
+        3,
+        2,
+        1,
+        0,
+        2,
+        25,
+        24,
+        34,
+        19,
+        7,
+        19,
+        5,
+        6,
+        8,
+        5,
+        3,
+        3,
+        3,
+        10,
+        2,
+        1,
+        0
+      ],
+      [
+        2,
+        6,
+        2,
+        0,
+        0,
+        0,
+        6,
+        3,
+        3,
+        14,
+        11,
+        12,
+        13,
+        7,
+        5,
+        17,
+        2,
+        5,
+        38,
+        25,
+        4,
+        2,
+        1,
+        3
+      ],
+      [
+        4,
+        7,
+        2,
+        0,
+        1,
+        1,
+        1,
+        2,
+        9,
+        39,
+        10,
+        27,
+        13,
+        7,
+        3,
+        2,
+        3,
+        3,
+        11,
+        9,
+        8,
+        1,
+        1,
+        4
+      ]
+    ]
+  },
+  "commitHabits": {
+    "publicMessagesAnalyzed": 1130,
+    "avgMessageLength": 47.2,
+    "medianMessageLength": 53,
+    "topHeadlines": [
+      {
+        "text": "update streak stats",
+        "count": 176
+      },
+      {
+        "text": "chore: refresh contribution graph and stats [skip ci]",
+        "count": 153
+      },
+      {
+        "text": "update readme.md",
+        "count": 41
+      },
+      {
+        "text": "add files via upload",
+        "count": 9
+      },
+      {
+        "text": "initial commit",
+        "count": 8
+      },
+      {
+        "text": "update isometric.yml",
+        "count": 5
+      }
+    ],
+    "shortestPublicCommits": [
+      "docs:readme",
+      "docs:fix typo",
+      "Initial commit",
+      "initial commit",
+      "Delete LICENSE",
+      "Update SETUP.md"
+    ],
+    "topWords": [
+      {
+        "word": "stats",
+        "count": 335
+      },
+      {
+        "word": "streak",
+        "count": 181
+      },
+      {
+        "word": "contribution",
+        "count": 168
+      },
+      {
+        "word": "graph",
+        "count": 164
+      },
+      {
+        "word": "refresh",
+        "count": 162
+      },
+      {
+        "word": "skip",
+        "count": 159
+      },
+      {
+        "word": "readme",
+        "count": 127
+      },
+      {
+        "word": "license",
+        "count": 55
+      },
+      {
+        "word": "remove",
+        "count": 40
+      },
+      {
+        "word": "data",
+        "count": 32
+      },
+      {
+        "word": "implement",
+        "count": 29
+      },
+      {
+        "word": "release",
+        "count": 26
+      },
+      {
+        "word": "workflow",
+        "count": 23
+      },
+      {
+        "word": "align",
+        "count": 23
+      },
+      {
+        "word": "yml",
+        "count": 22
+      },
+      {
+        "word": "dashboard",
+        "count": 22
+      },
+      {
+        "word": "apache",
+        "count": 21
+      },
+      {
+        "word": "github",
+        "count": 20
+      }
+    ]
+  },
+  "monthly": [
+    {
+      "index": 0,
+      "label": "Jan",
+      "days": 31,
+      "contributions": 1,
+      "activeDays": 1,
+      "silentDays": 30,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "net": 0,
+      "peakDay": {
+        "date": "2026-01-05",
+        "count": 1
+      }
+    },
+    {
+      "index": 1,
+      "label": "Feb",
+      "days": 28,
+      "contributions": 11,
+      "activeDays": 2,
+      "silentDays": 26,
+      "commits": 7,
+      "additions": 1056,
+      "deletions": 35,
+      "net": 1021,
+      "peakDay": {
+        "date": "2026-02-07",
+        "count": 6
+      }
+    },
+    {
+      "index": 2,
+      "label": "Mar",
+      "days": 31,
+      "contributions": 164,
+      "activeDays": 26,
+      "silentDays": 5,
+      "commits": 109,
+      "additions": 1262176,
+      "deletions": 1238880,
+      "net": 23296,
+      "peakDay": {
+        "date": "2026-03-07",
+        "count": 18
+      }
+    },
+    {
+      "index": 3,
+      "label": "Apr",
+      "days": 30,
+      "contributions": 181,
+      "activeDays": 30,
+      "silentDays": 0,
+      "commits": 93,
+      "additions": 29627,
+      "deletions": 6413,
+      "net": 23214,
+      "peakDay": {
+        "date": "2026-04-07",
+        "count": 17
+      }
+    },
+    {
+      "index": 4,
+      "label": "May",
+      "days": 31,
+      "contributions": 85,
+      "activeDays": 31,
+      "silentDays": 0,
+      "commits": 40,
+      "additions": 587,
+      "deletions": 1997,
+      "net": -1410,
+      "peakDay": {
+        "date": "2026-05-03",
+        "count": 8
+      }
+    },
+    {
+      "index": 5,
+      "label": "Jun",
+      "days": 30,
+      "contributions": 135,
+      "activeDays": 30,
+      "silentDays": 0,
+      "commits": 101,
+      "additions": 29137,
+      "deletions": 1579,
+      "net": 27558,
+      "peakDay": {
+        "date": "2026-06-27",
+        "count": 13
+      }
+    },
+    {
+      "index": 6,
+      "label": "Jul",
+      "days": 31,
+      "contributions": 93,
+      "activeDays": 24,
+      "silentDays": 7,
+      "commits": 54,
+      "additions": 11507,
+      "deletions": 1623,
+      "net": 9884,
+      "peakDay": {
+        "date": "2026-07-10",
+        "count": 14
+      }
+    },
+    {
+      "index": 7,
+      "label": "Aug",
+      "days": 31,
+      "contributions": 5,
+      "activeDays": 4,
+      "silentDays": 27,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "net": 0,
+      "peakDay": {
+        "date": "2026-08-30",
+        "count": 2
+      }
+    },
+    {
+      "index": 8,
+      "label": "Sep",
+      "days": 30,
+      "contributions": 1,
+      "activeDays": 1,
+      "silentDays": 29,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0,
+      "net": 0,
+      "peakDay": {
+        "date": "2026-09-13",
+        "count": 1
+      }
+    },
+    {
+      "index": 9,
+      "label": "Oct",
+      "days": 31,
+      "contributions": 120,
+      "activeDays": 15,
+      "silentDays": 16,
+      "commits": 61,
+      "additions": 185189,
+      "deletions": 4163,
+      "net": 181026,
+      "peakDay": {
+        "date": "2026-10-27",
+        "count": 47
+      }
+    },
+    {
+      "index": 10,
+      "label": "Nov",
+      "days": 30,
+      "contributions": 1336,
+      "activeDays": 30,
+      "silentDays": 0,
+      "commits": 395,
+      "additions": 295430,
+      "deletions": 27039,
+      "net": 268391,
+      "peakDay": {
+        "date": "2026-11-30",
+        "count": 141
+      }
+    },
+    {
+      "index": 11,
+      "label": "Dec",
+      "days": 31,
+      "contributions": 1307,
+      "activeDays": 31,
+      "silentDays": 0,
+      "commits": 408,
+      "additions": 92967,
+      "deletions": 26225,
+      "net": 66742,
+      "peakDay": {
+        "date": "2026-12-04",
+        "count": 169
+      }
+    }
+  ],
+  "quarterly": [
+    {
+      "label": "Q1",
+      "contributions": 176,
+      "activeDays": 29,
+      "silentDays": 61,
+      "additions": 1263232,
+      "deletions": 1238915
+    },
+    {
+      "label": "Q2",
+      "contributions": 401,
+      "activeDays": 91,
+      "silentDays": 0,
+      "additions": 59351,
+      "deletions": 9989
+    },
+    {
+      "label": "Q3",
+      "contributions": 99,
+      "activeDays": 29,
+      "silentDays": 63,
+      "additions": 11507,
+      "deletions": 1623
+    },
+    {
+      "label": "Q4",
+      "contributions": 2763,
+      "activeDays": 76,
+      "silentDays": 16,
+      "additions": 573586,
+      "deletions": 57427
+    }
+  ],
+  "languages": [
+    {
+      "name": "JavaScript",
+      "color": "#f1e05a",
+      "bytes": 8931653,
+      "repos": 38,
+      "share": 47.2
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "bytes": 4452950,
+      "repos": 14,
+      "share": 23.5
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "bytes": 2021646,
+      "repos": 18,
+      "share": 10.7
+    },
+    {
+      "name": "HTML",
+      "color": "#e34c26",
+      "bytes": 986783,
+      "repos": 32,
+      "share": 5.2
+    },
+    {
+      "name": "CSS",
+      "color": "#663399",
+      "bytes": 863349,
+      "repos": 37,
+      "share": 4.6
+    },
+    {
+      "name": "Blade",
+      "color": "#f7523f",
+      "bytes": 314413,
+      "repos": 1,
+      "share": 1.7
+    },
+    {
+      "name": "Swift",
+      "color": "#F05138",
+      "bytes": 309453,
+      "repos": 1,
+      "share": 1.6
+    },
+    {
+      "name": "C++",
+      "color": "#f34b7d",
+      "bytes": 177901,
+      "repos": 1,
+      "share": 0.9
+    },
+    {
+      "name": "PHP",
+      "color": "#4F5D95",
+      "bytes": 153444,
+      "repos": 1,
+      "share": 0.8
+    },
+    {
+      "name": "Jupyter Notebook",
+      "color": "#DA5B0B",
+      "bytes": 137667,
+      "repos": 1,
+      "share": 0.7
+    }
+  ],
+  "repos": [
+    {
+      "name": "ayushcmd",
+      "fullName": "ayushcmd/ayushcmd",
+      "url": "https://github.com/ayushcmd/ayushcmd",
+      "description": "README profile page",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 5,
+      "forks": 1,
+      "commits": 425,
+      "graphqlContributions": 444,
+      "additions": 23419,
+      "deletions": 16613,
+      "net": 6806,
+      "filesChanged": 2084,
+      "activeDays": 192
+    },
+    {
+      "name": "AyushLM",
+      "fullName": "ayushcmd/AyushLM",
+      "url": "https://github.com/ayushcmd/AyushLM",
+      "description": "AyushLM is a personal AI platform for Ayush Raj, built with verified knowledge, ai models Inference, and Cloudflare infrastructure.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 59,
+      "forks": 0,
+      "commits": 105,
+      "graphqlContributions": 138,
+      "additions": 80394,
+      "deletions": 7590,
+      "net": 72804,
+      "filesChanged": 1224,
+      "activeDays": 7
+    },
+    {
+      "name": "india-crime-analytics",
+      "fullName": "ayushcmd/india-crime-analytics",
+      "url": "https://github.com/ayushcmd/india-crime-analytics",
+      "description": "Data intelligence dashboard on Indian crime trends using NCRB data — built with React, Recharts, Chart.js & MongoDB Atlas.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 82,
+      "forks": 1,
+      "commits": 82,
+      "graphqlContributions": 137,
+      "additions": 1254750,
+      "deletions": 1241139,
+      "net": 13611,
+      "filesChanged": 17353,
+      "activeDays": 8
+    },
+    {
+      "name": "cloud_monitor",
+      "fullName": "ayushcmd/cloud_monitor",
+      "url": "https://github.com/ayushcmd/cloud_monitor",
+      "description": "A lightweight Docker monitoring platform for tracking container health, resource usage, and system metrics through a web dashboard.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 91,
+      "forks": 1,
+      "commits": 59,
+      "graphqlContributions": 94,
+      "additions": 25664,
+      "deletions": 3435,
+      "net": 22229,
+      "filesChanged": 233,
+      "activeDays": 10
+    },
+    {
+      "name": "commoditychain",
+      "fullName": "ayushcmd/commoditychain",
+      "url": "https://github.com/ayushcmd/commoditychain",
+      "description": "Real-time commodity intelligence platform — live prices, AI analysis, India markets, correlation & simulator tools.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 96,
+      "forks": 1,
+      "commits": 57,
+      "graphqlContributions": 87,
+      "additions": 20819,
+      "deletions": 2649,
+      "net": 18170,
+      "filesChanged": 398,
+      "activeDays": 7
+    },
+    {
+      "name": "iitp-cet-mock",
+      "fullName": "ayushcmd/iitp-cet-mock",
+      "url": "https://github.com/ayushcmd/iitp-cet-mock",
+      "description": "Unofficial IIT Patna CET website replica built with HTML5, CSS3 and vanilla JavaScript for frontend learning, responsive UI design and accessibility practice.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "HTML",
+      "languageColor": "#e34c26",
+      "stars": 2,
+      "forks": 0,
+      "commits": 36,
+      "graphqlContributions": 47,
+      "additions": 14211,
+      "deletions": 644,
+      "net": 13567,
+      "filesChanged": 173,
+      "activeDays": 2
+    },
+    {
+      "name": "PortfolioStore99-Promotional",
+      "fullName": "PortfolioStore99/PortfolioStore99-Promotional",
+      "url": "https://github.com/PortfolioStore99/PortfolioStore99-Promotional",
+      "description": "A comprehensive architectural specification, product catalog, brand design system, and marketing blueprint for PortfolioStore 99 (portfoliostore99.in), the digital storefront for production-ready, unbundled developer portfolio templates",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "Other",
+      "languageColor": "#6e7681",
+      "stars": 195,
+      "forks": 0,
+      "commits": 28,
+      "graphqlContributions": 45,
+      "additions": 10107,
+      "deletions": 8895,
+      "net": 1212,
+      "filesChanged": 129,
+      "activeDays": 21
+    },
+    {
+      "name": "Private Repository 04",
+      "fullName": "Private Repository 04",
+      "url": null,
+      "description": "Private repository (details anonymized for public view).",
+      "isPrivate": true,
+      "isFork": false,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 0,
+      "forks": 0,
+      "commits": 71,
+      "graphqlContributions": 0,
+      "additions": 642,
+      "deletions": 187,
+      "net": 455,
+      "filesChanged": 71,
+      "activeDays": 2
+    },
+    {
+      "name": "ai-agent-hub",
+      "fullName": "Readmify/ai-agent-hub",
+      "url": "https://github.com/Readmify/ai-agent-hub",
+      "description": "The standalone, primary-sourced, visual knowledge base for AI agents — types, concepts, architectures, patterns, open protocols, tooling, safety risks, evaluations, and guided learning paths.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 2,
+      "forks": 0,
+      "commits": 31,
+      "graphqlContributions": 31,
+      "additions": 23027,
+      "deletions": 1936,
+      "net": 21091,
+      "filesChanged": 348,
+      "activeDays": 1
+    },
+    {
+      "name": "my-site-description",
+      "fullName": "ayushcmd/my-site-description",
+      "url": "https://github.com/ayushcmd/my-site-description",
+      "description": "Short documentation of my developer portfolio covering architecture, design decisions, components, tech stack, and deployment.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "Other",
+      "languageColor": "#6e7681",
+      "stars": 18,
+      "forks": 0,
+      "commits": 27,
+      "graphqlContributions": 27,
+      "additions": 0,
+      "deletions": 0,
+      "net": 0,
+      "filesChanged": 0,
+      "activeDays": 0
+    },
+    {
+      "name": "waytodoomsday",
+      "fullName": "ayushcmd/waytodoomsday",
+      "url": "https://github.com/ayushcmd/waytodoomsday",
+      "description": "An MCU watch-order tracker and countdown site for Avengers: Doomsday, timeline, phases, and character spotlight built with Astro and React.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 50,
+      "forks": 0,
+      "commits": 16,
+      "graphqlContributions": 35,
+      "additions": 9938,
+      "deletions": 842,
+      "net": 9096,
+      "filesChanged": 82,
+      "activeDays": 5
+    },
+    {
+      "name": "lang-hunt",
+      "fullName": "ayushcmd/lang-hunt",
+      "url": "https://github.com/ayushcmd/lang-hunt",
+      "description": "",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "CSS",
+      "languageColor": "#663399",
+      "stars": 0,
+      "forks": 0,
+      "commits": 23,
+      "graphqlContributions": 25,
+      "additions": 2135,
+      "deletions": 275,
+      "net": 1860,
+      "filesChanged": 23,
+      "activeDays": 2
+    },
+    {
+      "name": "open-workers",
+      "fullName": "ayushcmd/open-workers",
+      "url": "https://github.com/ayushcmd/open-workers",
+      "description": "Open-source GitHub automation bot for licensing, community standards, security, documentation, PR & issue management, and repository maintenance. One GitHub App, multiple capabilities.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": 46,
+      "forks": 0,
+      "commits": 7,
+      "graphqlContributions": 36,
+      "additions": 4069,
+      "deletions": 249,
+      "net": 3820,
+      "filesChanged": 26,
+      "activeDays": 6
+    },
+    {
+      "name": "dollar-hegemony",
+      "fullName": "ayushcmd/dollar-hegemony",
+      "url": "https://github.com/ayushcmd/dollar-hegemony",
+      "description": "ML research system analyzing USD dominance across BRICS vs G7 economies — featuring a novel Dollar Stress Index, XGBoost + LSTM + Transformer ensemble, FastAPI & Plotly Dash.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 169,
+      "forks": 3,
+      "commits": 20,
+      "graphqlContributions": 21,
+      "additions": 9130,
+      "deletions": 203,
+      "net": 8927,
+      "filesChanged": 46,
+      "activeDays": 9
+    },
+    {
+      "name": "true-tour",
+      "fullName": "ayushcmd/true-tour",
+      "url": "https://github.com/ayushcmd/true-tour",
+      "description": "Full-stack Tour & Travel Booking System for curated Indian destinations, built with Node.js, Express, MongoDB (Mongoose), EJS & Tailwind CSS. Features theme/budget filtering, JWT auth with RBAC, real-time seat booking, REST API, and an Admin Dashboard.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "EJS",
+      "languageColor": "#a91e50",
+      "stars": 0,
+      "forks": 0,
+      "commits": 14,
+      "graphqlContributions": 25,
+      "additions": 5783,
+      "deletions": 1083,
+      "net": 4700,
+      "filesChanged": 121,
+      "activeDays": 1
+    },
+    {
+      "name": "pare",
+      "fullName": "ayushcmd/pare",
+      "url": "https://github.com/ayushcmd/pare",
+      "description": "Local-first AI context analyzer and MCP server that finds token waste, explains suggestions, and offers review-required drafts.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 0,
+      "commits": 13,
+      "graphqlContributions": 25,
+      "additions": 13595,
+      "deletions": 156,
+      "net": 13439,
+      "filesChanged": 117,
+      "activeDays": 2
+    },
+    {
+      "name": "Private Repository 01",
+      "fullName": "Private Repository 01",
+      "url": null,
+      "description": "Private repository (details anonymized for public view).",
+      "isPrivate": true,
+      "isFork": false,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 0,
+      "forks": 0,
+      "commits": 37,
+      "graphqlContributions": 0,
+      "additions": 37188,
+      "deletions": 8611,
+      "net": 28577,
+      "filesChanged": 423,
+      "activeDays": 11
+    },
+    {
+      "name": "cargo-vision-ai",
+      "fullName": "ayushcmd/cargo-vision-ai",
+      "url": "https://github.com/ayushcmd/cargo-vision-ai",
+      "description": "Local-first railway wagon inspection using YOLOv8, OCR, image enhancement, defect detection, and automated PDF reports.",
+      "isPrivate": false,
+      "isFork": false,
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 41,
+      "forks": 0,
+      "commits": 18,
+      "graphqlContributions": 18,
+      "additions": 0,
+      "deletions": 0,
+      "net": 0,
+      "filesChanged": 0,
+      "activeDays": 2
+    }
+  ],
+  "daily": [
+    {
+      "date": "2026-01-01",
+      "dayOfYear": 1,
+      "month": 0,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-02",
+      "dayOfYear": 2,
+      "month": 0,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-03",
+      "dayOfYear": 3,
+      "month": 0,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-04",
+      "dayOfYear": 4,
+      "month": 0,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-05",
+      "dayOfYear": 5,
+      "month": 0,
+      "weekday": 1,
+      "count": 1,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-06",
+      "dayOfYear": 6,
+      "month": 0,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-07",
+      "dayOfYear": 7,
+      "month": 0,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-08",
+      "dayOfYear": 8,
+      "month": 0,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-09",
+      "dayOfYear": 9,
+      "month": 0,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-10",
+      "dayOfYear": 10,
+      "month": 0,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-11",
+      "dayOfYear": 11,
+      "month": 0,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-12",
+      "dayOfYear": 12,
+      "month": 0,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-13",
+      "dayOfYear": 13,
+      "month": 0,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-14",
+      "dayOfYear": 14,
+      "month": 0,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-15",
+      "dayOfYear": 15,
+      "month": 0,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-16",
+      "dayOfYear": 16,
+      "month": 0,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-17",
+      "dayOfYear": 17,
+      "month": 0,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-18",
+      "dayOfYear": 18,
+      "month": 0,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-19",
+      "dayOfYear": 19,
+      "month": 0,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-20",
+      "dayOfYear": 20,
+      "month": 0,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-21",
+      "dayOfYear": 21,
+      "month": 0,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-22",
+      "dayOfYear": 22,
+      "month": 0,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-23",
+      "dayOfYear": 23,
+      "month": 0,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-24",
+      "dayOfYear": 24,
+      "month": 0,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-25",
+      "dayOfYear": 25,
+      "month": 0,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-26",
+      "dayOfYear": 26,
+      "month": 0,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-27",
+      "dayOfYear": 27,
+      "month": 0,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-28",
+      "dayOfYear": 28,
+      "month": 0,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-29",
+      "dayOfYear": 29,
+      "month": 0,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-30",
+      "dayOfYear": 30,
+      "month": 0,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-01-31",
+      "dayOfYear": 31,
+      "month": 0,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-01",
+      "dayOfYear": 32,
+      "month": 1,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-02",
+      "dayOfYear": 33,
+      "month": 1,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-03",
+      "dayOfYear": 34,
+      "month": 1,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-04",
+      "dayOfYear": 35,
+      "month": 1,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-05",
+      "dayOfYear": 36,
+      "month": 1,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-06",
+      "dayOfYear": 37,
+      "month": 1,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-07",
+      "dayOfYear": 38,
+      "month": 1,
+      "weekday": 6,
+      "count": 6,
+      "commits": 5,
+      "additions": 91,
+      "deletions": 35
+    },
+    {
+      "date": "2026-02-08",
+      "dayOfYear": 39,
+      "month": 1,
+      "weekday": 0,
+      "count": 5,
+      "commits": 2,
+      "additions": 965,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-09",
+      "dayOfYear": 40,
+      "month": 1,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-10",
+      "dayOfYear": 41,
+      "month": 1,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-11",
+      "dayOfYear": 42,
+      "month": 1,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-12",
+      "dayOfYear": 43,
+      "month": 1,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-13",
+      "dayOfYear": 44,
+      "month": 1,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-14",
+      "dayOfYear": 45,
+      "month": 1,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-15",
+      "dayOfYear": 46,
+      "month": 1,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-16",
+      "dayOfYear": 47,
+      "month": 1,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-17",
+      "dayOfYear": 48,
+      "month": 1,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-18",
+      "dayOfYear": 49,
+      "month": 1,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-19",
+      "dayOfYear": 50,
+      "month": 1,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-20",
+      "dayOfYear": 51,
+      "month": 1,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-21",
+      "dayOfYear": 52,
+      "month": 1,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-22",
+      "dayOfYear": 53,
+      "month": 1,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-23",
+      "dayOfYear": 54,
+      "month": 1,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-24",
+      "dayOfYear": 55,
+      "month": 1,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-25",
+      "dayOfYear": 56,
+      "month": 1,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-26",
+      "dayOfYear": 57,
+      "month": 1,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-27",
+      "dayOfYear": 58,
+      "month": 1,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-02-28",
+      "dayOfYear": 59,
+      "month": 1,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-03-01",
+      "dayOfYear": 60,
+      "month": 2,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-03-02",
+      "dayOfYear": 61,
+      "month": 2,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-03-03",
+      "dayOfYear": 62,
+      "month": 2,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-03-04",
+      "dayOfYear": 63,
+      "month": 2,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-03-05",
+      "dayOfYear": 64,
+      "month": 2,
+      "weekday": 4,
+      "count": 2,
+      "commits": 1,
+      "additions": 1912,
+      "deletions": 778
+    },
+    {
+      "date": "2026-03-06",
+      "dayOfYear": 65,
+      "month": 2,
+      "weekday": 5,
+      "count": 17,
+      "commits": 8,
+      "additions": 5235,
+      "deletions": 28
+    },
+    {
+      "date": "2026-03-07",
+      "dayOfYear": 66,
+      "month": 2,
+      "weekday": 6,
+      "count": 18,
+      "commits": 11,
+      "additions": 341,
+      "deletions": 90
+    },
+    {
+      "date": "2026-03-08",
+      "dayOfYear": 67,
+      "month": 2,
+      "weekday": 0,
+      "count": 8,
+      "commits": 8,
+      "additions": 46,
+      "deletions": 40
+    },
+    {
+      "date": "2026-03-09",
+      "dayOfYear": 68,
+      "month": 2,
+      "weekday": 1,
+      "count": 1,
+      "commits": 1,
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "date": "2026-03-10",
+      "dayOfYear": 69,
+      "month": 2,
+      "weekday": 2,
+      "count": 10,
+      "commits": 6,
+      "additions": 1243627,
+      "deletions": 54
+    },
+    {
+      "date": "2026-03-11",
+      "dayOfYear": 70,
+      "month": 2,
+      "weekday": 3,
+      "count": 4,
+      "commits": 6,
+      "additions": 826,
+      "deletions": 227
+    },
+    {
+      "date": "2026-03-12",
+      "dayOfYear": 71,
+      "month": 2,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-03-13",
+      "dayOfYear": 72,
+      "month": 2,
+      "weekday": 5,
+      "count": 10,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-03-14",
+      "dayOfYear": 73,
+      "month": 2,
+      "weekday": 6,
+      "count": 6,
+      "commits": 2,
+      "additions": 841,
+      "deletions": 197
+    },
+    {
+      "date": "2026-03-15",
+      "dayOfYear": 74,
+      "month": 2,
+      "weekday": 0,
+      "count": 2,
+      "commits": 2,
+      "additions": 0,
+      "deletions": 18
+    },
+    {
+      "date": "2026-03-16",
+      "dayOfYear": 75,
+      "month": 2,
+      "weekday": 1,
+      "count": 1,
+      "commits": 1,
+      "additions": 14,
+      "deletions": 0
+    },
+    {
+      "date": "2026-03-17",
+      "dayOfYear": 76,
+      "month": 2,
+      "weekday": 2,
+      "count": 3,
+      "commits": 3,
+      "additions": 118,
+      "deletions": 43
+    },
+    {
+      "date": "2026-03-18",
+      "dayOfYear": 77,
+      "month": 2,
+      "weekday": 3,
+      "count": 5,
+      "commits": 3,
+      "additions": 5,
+      "deletions": 11
+    },
+    {
+      "date": "2026-03-19",
+      "dayOfYear": 78,
+      "month": 2,
+      "weekday": 4,
+      "count": 2,
+      "commits": 1,
+      "additions": 166,
+      "deletions": 147
+    },
+    {
+      "date": "2026-03-20",
+      "dayOfYear": 79,
+      "month": 2,
+      "weekday": 5,
+      "count": 3,
+      "commits": 1,
+      "additions": 2381,
+      "deletions": 329
+    },
+    {
+      "date": "2026-03-21",
+      "dayOfYear": 80,
+      "month": 2,
+      "weekday": 6,
+      "count": 1,
+      "commits": 1,
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "date": "2026-03-22",
+      "dayOfYear": 81,
+      "month": 2,
+      "weekday": 0,
+      "count": 8,
+      "commits": 6,
+      "additions": 1118,
+      "deletions": 3
+    },
+    {
+      "date": "2026-03-23",
+      "dayOfYear": 82,
+      "month": 2,
+      "weekday": 1,
+      "count": 1,
+      "commits": 1,
+      "additions": 33,
+      "deletions": 26
+    },
+    {
+      "date": "2026-03-24",
+      "dayOfYear": 83,
+      "month": 2,
+      "weekday": 2,
+      "count": 8,
+      "commits": 6,
+      "additions": 152,
+      "deletions": 17
+    },
+    {
+      "date": "2026-03-25",
+      "dayOfYear": 84,
+      "month": 2,
+      "weekday": 3,
+      "count": 2,
+      "commits": 1,
+      "additions": 2,
+      "deletions": 2
+    },
+    {
+      "date": "2026-03-26",
+      "dayOfYear": 85,
+      "month": 2,
+      "weekday": 4,
+      "count": 16,
+      "commits": 12,
+      "additions": 606,
+      "deletions": 209
+    },
+    {
+      "date": "2026-03-27",
+      "dayOfYear": 86,
+      "month": 2,
+      "weekday": 5,
+      "count": 8,
+      "commits": 4,
+      "additions": 7,
+      "deletions": 31
+    },
+    {
+      "date": "2026-03-28",
+      "dayOfYear": 87,
+      "month": 2,
+      "weekday": 6,
+      "count": 9,
+      "commits": 7,
+      "additions": 1034,
+      "deletions": 131
+    },
+    {
+      "date": "2026-03-29",
+      "dayOfYear": 88,
+      "month": 2,
+      "weekday": 0,
+      "count": 2,
+      "commits": 1,
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "date": "2026-03-30",
+      "dayOfYear": 89,
+      "month": 2,
+      "weekday": 1,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-03-31",
+      "dayOfYear": 90,
+      "month": 2,
+      "weekday": 2,
+      "count": 15,
+      "commits": 15,
+      "additions": 3704,
+      "deletions": 1236491
+    },
+    {
+      "date": "2026-04-01",
+      "dayOfYear": 91,
+      "month": 3,
+      "weekday": 3,
+      "count": 15,
+      "commits": 2,
+      "additions": 6,
+      "deletions": 5
+    },
+    {
+      "date": "2026-04-02",
+      "dayOfYear": 92,
+      "month": 3,
+      "weekday": 4,
+      "count": 12,
+      "commits": 6,
+      "additions": 1080,
+      "deletions": 49
+    },
+    {
+      "date": "2026-04-03",
+      "dayOfYear": 93,
+      "month": 3,
+      "weekday": 5,
+      "count": 1,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-04-04",
+      "dayOfYear": 94,
+      "month": 3,
+      "weekday": 6,
+      "count": 4,
+      "commits": 1,
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "date": "2026-04-05",
+      "dayOfYear": 95,
+      "month": 3,
+      "weekday": 0,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-04-06",
+      "dayOfYear": 96,
+      "month": 3,
+      "weekday": 1,
+      "count": 12,
+      "commits": 2,
+      "additions": 11168,
+      "deletions": 5
+    },
+    {
+      "date": "2026-04-07",
+      "dayOfYear": 97,
+      "month": 3,
+      "weekday": 2,
+      "count": 17,
+      "commits": 15,
+      "additions": 689,
+      "deletions": 397
+    },
+    {
+      "date": "2026-04-08",
+      "dayOfYear": 98,
+      "month": 3,
+      "weekday": 3,
+      "count": 10,
+      "commits": 7,
+      "additions": 178,
+      "deletions": 87
+    },
+    {
+      "date": "2026-04-09",
+      "dayOfYear": 99,
+      "month": 3,
+      "weekday": 4,
+      "count": 3,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-04-10",
+      "dayOfYear": 100,
+      "month": 3,
+      "weekday": 5,
+      "count": 7,
+      "commits": 5,
+      "additions": 8952,
+      "deletions": 74
+    },
+    {
+      "date": "2026-04-11",
+      "dayOfYear": 101,
+      "month": 3,
+      "weekday": 6,
+      "count": 10,
+      "commits": 1,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-04-12",
+      "dayOfYear": 102,
+      "month": 3,
+      "weekday": 0,
+      "count": 14,
+      "commits": 14,
+      "additions": 185,
+      "deletions": 165
+    },
+    {
+      "date": "2026-04-13",
+      "dayOfYear": 103,
+      "month": 3,
+      "weekday": 1,
+      "count": 11,
+      "commits": 6,
+      "additions": 4138,
+      "deletions": 21
+    },
+    {
+      "date": "2026-04-14",
+      "dayOfYear": 104,
+      "month": 3,
+      "weekday": 2,
+      "count": 4,
+      "commits": 1,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-04-15",
+      "dayOfYear": 105,
+      "month": 3,
+      "weekday": 3,
+      "count": 6,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-04-16",
+      "dayOfYear": 106,
+      "month": 3,
+      "weekday": 4,
+      "count": 4,
+      "commits": 1,
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "date": "2026-04-17",
+      "dayOfYear": 107,
+      "month": 3,
+      "weekday": 5,
+      "count": 3,
+      "commits": 2,
+      "additions": 16,
+      "deletions": 8
+    },
+    {
+      "date": "2026-04-18",
+      "dayOfYear": 108,
+      "month": 3,
+      "weekday": 6,
+      "count": 3,
+      "commits": 1,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-04-19",
+      "dayOfYear": 109,
+      "month": 3,
+      "weekday": 0,
+      "count": 3,
+      "commits": 1,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-04-20",
+      "dayOfYear": 110,
+      "month": 3,
+      "weekday": 1,
+      "count": 3,
+      "commits": 3,
+      "additions": 676,
+      "deletions": 115
+    },
+    {
+      "date": "2026-04-21",
+      "dayOfYear": 111,
+      "month": 3,
+      "weekday": 2,
+      "count": 3,
+      "commits": 2,
+      "additions": 52,
+      "deletions": 136
+    },
+    {
+      "date": "2026-04-22",
+      "dayOfYear": 112,
+      "month": 3,
+      "weekday": 3,
+      "count": 2,
+      "commits": 2,
+      "additions": 115,
+      "deletions": 7
+    },
+    {
+      "date": "2026-04-23",
+      "dayOfYear": 113,
+      "month": 3,
+      "weekday": 4,
+      "count": 10,
+      "commits": 7,
+      "additions": 2121,
+      "deletions": 5099
+    },
+    {
+      "date": "2026-04-24",
+      "dayOfYear": 114,
+      "month": 3,
+      "weekday": 5,
+      "count": 6,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-04-25",
+      "dayOfYear": 115,
+      "month": 3,
+      "weekday": 6,
+      "count": 5,
+      "commits": 2,
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "date": "2026-04-26",
+      "dayOfYear": 116,
+      "month": 3,
+      "weekday": 0,
+      "count": 3,
+      "commits": 2,
+      "additions": 181,
+      "deletions": 167
+    },
+    {
+      "date": "2026-04-27",
+      "dayOfYear": 117,
+      "month": 3,
+      "weekday": 1,
+      "count": 2,
+      "commits": 2,
+      "additions": 5,
+      "deletions": 13
+    },
+    {
+      "date": "2026-04-28",
+      "dayOfYear": 118,
+      "month": 3,
+      "weekday": 2,
+      "count": 2,
+      "commits": 1,
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "date": "2026-04-29",
+      "dayOfYear": 119,
+      "month": 3,
+      "weekday": 3,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-04-30",
+      "dayOfYear": 120,
+      "month": 3,
+      "weekday": 4,
+      "count": 2,
+      "commits": 1,
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "date": "2026-05-01",
+      "dayOfYear": 121,
+      "month": 4,
+      "weekday": 5,
+      "count": 4,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-02",
+      "dayOfYear": 122,
+      "month": 4,
+      "weekday": 6,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-03",
+      "dayOfYear": 123,
+      "month": 4,
+      "weekday": 0,
+      "count": 8,
+      "commits": 1,
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "date": "2026-05-04",
+      "dayOfYear": 124,
+      "month": 4,
+      "weekday": 1,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-05",
+      "dayOfYear": 125,
+      "month": 4,
+      "weekday": 2,
+      "count": 3,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-06",
+      "dayOfYear": 126,
+      "month": 4,
+      "weekday": 3,
+      "count": 7,
+      "commits": 2,
+      "additions": 162,
+      "deletions": 1808
+    },
+    {
+      "date": "2026-05-07",
+      "dayOfYear": 127,
+      "month": 4,
+      "weekday": 4,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-08",
+      "dayOfYear": 128,
+      "month": 4,
+      "weekday": 5,
+      "count": 2,
+      "commits": 3,
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "date": "2026-05-09",
+      "dayOfYear": 129,
+      "month": 4,
+      "weekday": 6,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-10",
+      "dayOfYear": 130,
+      "month": 4,
+      "weekday": 0,
+      "count": 3,
+      "commits": 2,
+      "additions": 273,
+      "deletions": 37
+    },
+    {
+      "date": "2026-05-11",
+      "dayOfYear": 131,
+      "month": 4,
+      "weekday": 1,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-12",
+      "dayOfYear": 132,
+      "month": 4,
+      "weekday": 2,
+      "count": 4,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-13",
+      "dayOfYear": 133,
+      "month": 4,
+      "weekday": 3,
+      "count": 2,
+      "commits": 1,
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "date": "2026-05-14",
+      "dayOfYear": 134,
+      "month": 4,
+      "weekday": 4,
+      "count": 1,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-15",
+      "dayOfYear": 135,
+      "month": 4,
+      "weekday": 5,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-16",
+      "dayOfYear": 136,
+      "month": 4,
+      "weekday": 6,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-17",
+      "dayOfYear": 137,
+      "month": 4,
+      "weekday": 0,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-18",
+      "dayOfYear": 138,
+      "month": 4,
+      "weekday": 1,
+      "count": 2,
+      "commits": 1,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-05-19",
+      "dayOfYear": 139,
+      "month": 4,
+      "weekday": 2,
+      "count": 2,
+      "commits": 1,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-05-20",
+      "dayOfYear": 140,
+      "month": 4,
+      "weekday": 3,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-21",
+      "dayOfYear": 141,
+      "month": 4,
+      "weekday": 4,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-22",
+      "dayOfYear": 142,
+      "month": 4,
+      "weekday": 5,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-23",
+      "dayOfYear": 143,
+      "month": 4,
+      "weekday": 6,
+      "count": 3,
+      "commits": 2,
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "date": "2026-05-24",
+      "dayOfYear": 144,
+      "month": 4,
+      "weekday": 0,
+      "count": 3,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-25",
+      "dayOfYear": 145,
+      "month": 4,
+      "weekday": 1,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-26",
+      "dayOfYear": 146,
+      "month": 4,
+      "weekday": 2,
+      "count": 3,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-27",
+      "dayOfYear": 147,
+      "month": 4,
+      "weekday": 3,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-05-28",
+      "dayOfYear": 148,
+      "month": 4,
+      "weekday": 4,
+      "count": 2,
+      "commits": 2,
+      "additions": 3,
+      "deletions": 3
+    },
+    {
+      "date": "2026-05-29",
+      "dayOfYear": 149,
+      "month": 4,
+      "weekday": 5,
+      "count": 4,
+      "commits": 3,
+      "additions": 14,
+      "deletions": 14
+    },
+    {
+      "date": "2026-05-30",
+      "dayOfYear": 150,
+      "month": 4,
+      "weekday": 6,
+      "count": 4,
+      "commits": 2,
+      "additions": 4,
+      "deletions": 4
+    },
+    {
+      "date": "2026-05-31",
+      "dayOfYear": 151,
+      "month": 4,
+      "weekday": 0,
+      "count": 2,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-06-01",
+      "dayOfYear": 152,
+      "month": 5,
+      "weekday": 1,
+      "count": 2,
+      "commits": 2,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-06-02",
+      "dayOfYear": 153,
+      "month": 5,
+      "weekday": 2,
+      "count": 5,
+      "commits": 4,
+      "additions": 14,
+      "deletions": 14
+    },
+    {
+      "date": "2026-06-03",
+      "dayOfYear": 154,
+      "month": 5,
+      "weekday": 3,
+      "count": 4,
+      "commits": 3,
+      "additions": 158,
+      "deletions": 228
+    },
+    {
+      "date": "2026-06-04",
+      "dayOfYear": 155,
+      "month": 5,
+      "weekday": 4,
+      "count": 4,
+      "commits": 4,
+      "additions": 111,
+      "deletions": 111
+    },
+    {
+      "date": "2026-06-05",
+      "dayOfYear": 156,
+      "month": 5,
+      "weekday": 5,
+      "count": 4,
+      "commits": 3,
+      "additions": 197,
+      "deletions": 127
+    },
+    {
+      "date": "2026-06-06",
+      "dayOfYear": 157,
+      "month": 5,
+      "weekday": 6,
+      "count": 3,
+      "commits": 2,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-06-07",
+      "dayOfYear": 158,
+      "month": 5,
+      "weekday": 0,
+      "count": 4,
+      "commits": 3,
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "date": "2026-06-08",
+      "dayOfYear": 159,
+      "month": 5,
+      "weekday": 1,
+      "count": 3,
+      "commits": 3,
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "date": "2026-06-09",
+      "dayOfYear": 160,
+      "month": 5,
+      "weekday": 2,
+      "count": 4,
+      "commits": 3,
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "date": "2026-06-10",
+      "dayOfYear": 161,
+      "month": 5,
+      "weekday": 3,
+      "count": 3,
+      "commits": 2,
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "date": "2026-06-11",
+      "dayOfYear": 162,
+      "month": 5,
+      "weekday": 4,
+      "count": 4,
+      "commits": 3,
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "date": "2026-06-12",
+      "dayOfYear": 163,
+      "month": 5,
+      "weekday": 5,
+      "count": 4,
+      "commits": 4,
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "date": "2026-06-13",
+      "dayOfYear": 164,
+      "month": 5,
+      "weekday": 6,
+      "count": 4,
+      "commits": 3,
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "date": "2026-06-14",
+      "dayOfYear": 165,
+      "month": 5,
+      "weekday": 0,
+      "count": 5,
+      "commits": 4,
+      "additions": 33,
+      "deletions": 83
+    },
+    {
+      "date": "2026-06-15",
+      "dayOfYear": 166,
+      "month": 5,
+      "weekday": 1,
+      "count": 5,
+      "commits": 4,
+      "additions": 21,
+      "deletions": 11
+    },
+    {
+      "date": "2026-06-16",
+      "dayOfYear": 167,
+      "month": 5,
+      "weekday": 2,
+      "count": 3,
+      "commits": 2,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-06-17",
+      "dayOfYear": 168,
+      "month": 5,
+      "weekday": 3,
+      "count": 3,
+      "commits": 4,
+      "additions": 8,
+      "deletions": 8
+    },
+    {
+      "date": "2026-06-18",
+      "dayOfYear": 169,
+      "month": 5,
+      "weekday": 4,
+      "count": 3,
+      "commits": 2,
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "date": "2026-06-19",
+      "dayOfYear": 170,
+      "month": 5,
+      "weekday": 5,
+      "count": 4,
+      "commits": 2,
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "date": "2026-06-20",
+      "dayOfYear": 171,
+      "month": 5,
+      "weekday": 6,
+      "count": 3,
+      "commits": 2,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-06-21",
+      "dayOfYear": 172,
+      "month": 5,
+      "weekday": 0,
+      "count": 4,
+      "commits": 2,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-06-22",
+      "dayOfYear": 173,
+      "month": 5,
+      "weekday": 1,
+      "count": 5,
+      "commits": 1,
+      "additions": 5,
+      "deletions": 5
+    },
+    {
+      "date": "2026-06-23",
+      "dayOfYear": 174,
+      "month": 5,
+      "weekday": 2,
+      "count": 4,
+      "commits": 3,
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "date": "2026-06-24",
+      "dayOfYear": 175,
+      "month": 5,
+      "weekday": 3,
+      "count": 5,
+      "commits": 3,
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "date": "2026-06-25",
+      "dayOfYear": 176,
+      "month": 5,
+      "weekday": 4,
+      "count": 7,
+      "commits": 3,
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "date": "2026-06-26",
+      "dayOfYear": 177,
+      "month": 5,
+      "weekday": 5,
+      "count": 4,
+      "commits": 3,
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "date": "2026-06-27",
+      "dayOfYear": 178,
+      "month": 5,
+      "weekday": 6,
+      "count": 13,
+      "commits": 8,
+      "additions": 9214,
+      "deletions": 529
+    },
+    {
+      "date": "2026-06-28",
+      "dayOfYear": 179,
+      "month": 5,
+      "weekday": 0,
+      "count": 11,
+      "commits": 11,
+      "additions": 18315,
+      "deletions": 292
+    },
+    {
+      "date": "2026-06-29",
+      "dayOfYear": 180,
+      "month": 5,
+      "weekday": 1,
+      "count": 5,
+      "commits": 5,
+      "additions": 923,
+      "deletions": 33
+    },
+    {
+      "date": "2026-06-30",
+      "dayOfYear": 181,
+      "month": 5,
+      "weekday": 2,
+      "count": 3,
+      "commits": 3,
+      "additions": 9,
+      "deletions": 9
+    },
+    {
+      "date": "2026-07-01",
+      "dayOfYear": 182,
+      "month": 6,
+      "weekday": 3,
+      "count": 2,
+      "commits": 3,
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "date": "2026-07-02",
+      "dayOfYear": 183,
+      "month": 6,
+      "weekday": 4,
+      "count": 5,
+      "commits": 2,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-07-03",
+      "dayOfYear": 184,
+      "month": 6,
+      "weekday": 5,
+      "count": 2,
+      "commits": 2,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-07-04",
+      "dayOfYear": 185,
+      "month": 6,
+      "weekday": 6,
+      "count": 2,
+      "commits": 2,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-07-05",
+      "dayOfYear": 186,
+      "month": 6,
+      "weekday": 0,
+      "count": 3,
+      "commits": 3,
+      "additions": 7,
+      "deletions": 7
+    },
+    {
+      "date": "2026-07-06",
+      "dayOfYear": 187,
+      "month": 6,
+      "weekday": 1,
+      "count": 3,
+      "commits": 2,
+      "additions": 6,
+      "deletions": 6
+    },
+    {
+      "date": "2026-07-07",
+      "dayOfYear": 188,
+      "month": 6,
+      "weekday": 2,
+      "count": 2,
+      "commits": 2,
+      "additions": 68,
+      "deletions": 138
+    },
+    {
+      "date": "2026-07-08",
+      "dayOfYear": 189,
+      "month": 6,
+      "weekday": 3,
+      "count": 3,
+      "commits": 3,
+      "additions": 143,
+      "deletions": 73
+    },
+    {
+      "date": "2026-07-09",
+      "dayOfYear": 190,
+      "month": 6,
+      "weekday": 4,
+      "count": 4,
+      "commits": 4,
+      "additions": 307,
+      "deletions": 144
+    },
+    {
+      "date": "2026-07-10",
+      "dayOfYear": 191,
+      "month": 6,
+      "weekday": 5,
+      "count": 14,
+      "commits": 8,
+      "additions": 5750,
+      "deletions": 464
+    },
+    {
+      "date": "2026-07-11",
+      "dayOfYear": 192,
+      "month": 6,
+      "weekday": 6,
+      "count": 4,
+      "commits": 1,
+      "additions": 0,
+      "deletions": 23
+    },
+    {
+      "date": "2026-07-12",
+      "dayOfYear": 193,
+      "month": 6,
+      "weekday": 0,
+      "count": 1,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-07-13",
+      "dayOfYear": 194,
+      "month": 6,
+      "weekday": 1,
+      "count": 4,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-07-14",
+      "dayOfYear": 195,
+      "month": 6,
+      "weekday": 2,
+      "count": 1,
+      "commits": 1,
+      "additions": 1,
+      "deletions": 1
+    },
+    {
+      "date": "2026-07-15",
+      "dayOfYear": 196,
+      "month": 6,
+      "weekday": 3,
+      "count": 13,
+      "commits": 5,
+      "additions": 2478,
+      "deletions": 1
+    },
+    {
+      "date": "2026-07-16",
+      "dayOfYear": 197,
+      "month": 6,
+      "weekday": 4,
+      "count": 3,
+      "commits": 2,
+      "additions": 94,
+      "deletions": 69
+    },
+    {
+      "date": "2026-07-17",
+      "dayOfYear": 198,
+      "month": 6,
+      "weekday": 5,
+      "count": 1,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-07-18",
+      "dayOfYear": 199,
+      "month": 6,
+      "weekday": 6,
+      "count": 2,
+      "commits": 1,
+      "additions": 66,
+      "deletions": 5
+    },
+    {
+      "date": "2026-07-19",
+      "dayOfYear": 200,
+      "month": 6,
+      "weekday": 0,
+      "count": 6,
+      "commits": 5,
+      "additions": 50,
+      "deletions": 72
+    },
+    {
+      "date": "2026-07-20",
+      "dayOfYear": 201,
+      "month": 6,
+      "weekday": 1,
+      "count": 1,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-07-21",
+      "dayOfYear": 202,
+      "month": 6,
+      "weekday": 2,
+      "count": 4,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-07-22",
+      "dayOfYear": 203,
+      "month": 6,
+      "weekday": 3,
+      "count": 3,
+      "commits": 2,
+      "additions": 2097,
+      "deletions": 179
+    },
+    {
+      "date": "2026-07-23",
+      "dayOfYear": 204,
+      "month": 6,
+      "weekday": 4,
+      "count": 7,
+      "commits": 6,
+      "additions": 415,
+      "deletions": 416
+    },
+    {
+      "date": "2026-07-24",
+      "dayOfYear": 205,
+      "month": 6,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-07-25",
+      "dayOfYear": 206,
+      "month": 6,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-07-26",
+      "dayOfYear": 207,
+      "month": 6,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-07-27",
+      "dayOfYear": 208,
+      "month": 6,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-07-28",
+      "dayOfYear": 209,
+      "month": 6,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-07-29",
+      "dayOfYear": 210,
+      "month": 6,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-07-30",
+      "dayOfYear": 211,
+      "month": 6,
+      "weekday": 4,
+      "count": 3,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-07-31",
+      "dayOfYear": 212,
+      "month": 6,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-01",
+      "dayOfYear": 213,
+      "month": 7,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-02",
+      "dayOfYear": 214,
+      "month": 7,
+      "weekday": 0,
+      "count": 1,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-03",
+      "dayOfYear": 215,
+      "month": 7,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-04",
+      "dayOfYear": 216,
+      "month": 7,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-05",
+      "dayOfYear": 217,
+      "month": 7,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-06",
+      "dayOfYear": 218,
+      "month": 7,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-07",
+      "dayOfYear": 219,
+      "month": 7,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-08",
+      "dayOfYear": 220,
+      "month": 7,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-09",
+      "dayOfYear": 221,
+      "month": 7,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-10",
+      "dayOfYear": 222,
+      "month": 7,
+      "weekday": 1,
+      "count": 1,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-11",
+      "dayOfYear": 223,
+      "month": 7,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-12",
+      "dayOfYear": 224,
+      "month": 7,
+      "weekday": 3,
+      "count": 1,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-13",
+      "dayOfYear": 225,
+      "month": 7,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-14",
+      "dayOfYear": 226,
+      "month": 7,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-15",
+      "dayOfYear": 227,
+      "month": 7,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-16",
+      "dayOfYear": 228,
+      "month": 7,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-17",
+      "dayOfYear": 229,
+      "month": 7,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-18",
+      "dayOfYear": 230,
+      "month": 7,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-19",
+      "dayOfYear": 231,
+      "month": 7,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-20",
+      "dayOfYear": 232,
+      "month": 7,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-21",
+      "dayOfYear": 233,
+      "month": 7,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-22",
+      "dayOfYear": 234,
+      "month": 7,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-23",
+      "dayOfYear": 235,
+      "month": 7,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-24",
+      "dayOfYear": 236,
+      "month": 7,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-25",
+      "dayOfYear": 237,
+      "month": 7,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-26",
+      "dayOfYear": 238,
+      "month": 7,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-27",
+      "dayOfYear": 239,
+      "month": 7,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-28",
+      "dayOfYear": 240,
+      "month": 7,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-29",
+      "dayOfYear": 241,
+      "month": 7,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-30",
+      "dayOfYear": 242,
+      "month": 7,
+      "weekday": 0,
+      "count": 2,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-08-31",
+      "dayOfYear": 243,
+      "month": 7,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-01",
+      "dayOfYear": 244,
+      "month": 8,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-02",
+      "dayOfYear": 245,
+      "month": 8,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-03",
+      "dayOfYear": 246,
+      "month": 8,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-04",
+      "dayOfYear": 247,
+      "month": 8,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-05",
+      "dayOfYear": 248,
+      "month": 8,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-06",
+      "dayOfYear": 249,
+      "month": 8,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-07",
+      "dayOfYear": 250,
+      "month": 8,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-08",
+      "dayOfYear": 251,
+      "month": 8,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-09",
+      "dayOfYear": 252,
+      "month": 8,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-10",
+      "dayOfYear": 253,
+      "month": 8,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-11",
+      "dayOfYear": 254,
+      "month": 8,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-12",
+      "dayOfYear": 255,
+      "month": 8,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-13",
+      "dayOfYear": 256,
+      "month": 8,
+      "weekday": 0,
+      "count": 1,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-14",
+      "dayOfYear": 257,
+      "month": 8,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-15",
+      "dayOfYear": 258,
+      "month": 8,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-16",
+      "dayOfYear": 259,
+      "month": 8,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-17",
+      "dayOfYear": 260,
+      "month": 8,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-18",
+      "dayOfYear": 261,
+      "month": 8,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-19",
+      "dayOfYear": 262,
+      "month": 8,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-20",
+      "dayOfYear": 263,
+      "month": 8,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-21",
+      "dayOfYear": 264,
+      "month": 8,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-22",
+      "dayOfYear": 265,
+      "month": 8,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-23",
+      "dayOfYear": 266,
+      "month": 8,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-24",
+      "dayOfYear": 267,
+      "month": 8,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-25",
+      "dayOfYear": 268,
+      "month": 8,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-26",
+      "dayOfYear": 269,
+      "month": 8,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-27",
+      "dayOfYear": 270,
+      "month": 8,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-28",
+      "dayOfYear": 271,
+      "month": 8,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-29",
+      "dayOfYear": 272,
+      "month": 8,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-09-30",
+      "dayOfYear": 273,
+      "month": 8,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-01",
+      "dayOfYear": 274,
+      "month": 9,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-02",
+      "dayOfYear": 275,
+      "month": 9,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-03",
+      "dayOfYear": 276,
+      "month": 9,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-04",
+      "dayOfYear": 277,
+      "month": 9,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-05",
+      "dayOfYear": 278,
+      "month": 9,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-06",
+      "dayOfYear": 279,
+      "month": 9,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-07",
+      "dayOfYear": 280,
+      "month": 9,
+      "weekday": 3,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-08",
+      "dayOfYear": 281,
+      "month": 9,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-09",
+      "dayOfYear": 282,
+      "month": 9,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-10",
+      "dayOfYear": 283,
+      "month": 9,
+      "weekday": 6,
+      "count": 1,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-11",
+      "dayOfYear": 284,
+      "month": 9,
+      "weekday": 0,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-12",
+      "dayOfYear": 285,
+      "month": 9,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-13",
+      "dayOfYear": 286,
+      "month": 9,
+      "weekday": 2,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-14",
+      "dayOfYear": 287,
+      "month": 9,
+      "weekday": 3,
+      "count": 2,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-15",
+      "dayOfYear": 288,
+      "month": 9,
+      "weekday": 4,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-16",
+      "dayOfYear": 289,
+      "month": 9,
+      "weekday": 5,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-17",
+      "dayOfYear": 290,
+      "month": 9,
+      "weekday": 6,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-18",
+      "dayOfYear": 291,
+      "month": 9,
+      "weekday": 0,
+      "count": 1,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-19",
+      "dayOfYear": 292,
+      "month": 9,
+      "weekday": 1,
+      "count": 0,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-20",
+      "dayOfYear": 293,
+      "month": 9,
+      "weekday": 2,
+      "count": 5,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-21",
+      "dayOfYear": 294,
+      "month": 9,
+      "weekday": 3,
+      "count": 4,
+      "commits": 0,
+      "additions": 0,
+      "deletions": 0
+    },
+    {
+      "date": "2026-10-22",
+      "dayOfYear": 295,
+      "month": 9,
+      "weekday": 4,
+      "count": 9,
+      "commits": 5,
+      "additions": 116882,
+      "deletions": 227
+    },
+    {
+      "date": "2026-10-23",
+      "dayOfYear": 296,
+      "month": 9,
+      "weekday": 5,
+      "count": 4,
+      "commits": 1,
+      "additions": 25,
+      "deletions": 21
+    },
+    {
+      "date": "2026-10-24",
+      "dayOfYear": 297,
+      "month": 9,
+      "weekday": 6,
+      "count": 3,
+      "commits": 1,
+      "additions": 16,
+      "deletions": 12
+    },
+    {
+      "date": "2026-10-25",
+      "dayOfYear": 298,
+      "month": 9,
+      "weekday": 0,
+      "count": 7,
+      "commits": 2,
+      "additions": 1153,
+      "deletions": 45
+    },
+    {
+      "date": "2026-10-26",
+      "dayOfYear": 299,
+      "month": 9,
+      "weekday": 1,
+      "count": 7,
+      "commits": 5,
+      "additions": 30839,
+      "deletions": 286
+    },
+    {
+      "date": "2026-10-27",
+      "dayOfYear": 300,
+      "month": 9,
+      "weekday": 2,
+      "count": 47,
+      "commits": 25,
+      "additions": 13634,
+      "deletions": 2000
+    },
+    {
+      "date": "2026-10-28",
+      "dayOfYear": 301,
+      "month": 9,
+      "weekday": 3,
+      "count": 4,
+      "commits": 2,
+      "additions": 497,
+      "deletions": 157
+    },
+    {
+      "date": "2026-10-29",
+      "dayOfYear": 302,
+      "month": 9,
+      "weekday": 4,
+      "count": 6,
+      "commits": 6,
+      "additions": 12698,
+      "deletions": 518
+    },
+    {
+      "date": "2026-10-30",
+      "dayOfYear": 303,
+      "month": 9,
+      "weekday": 5,
+      "count": 6,
+      "commits": 4,
+      "additions": 6115,
+      "deletions": 333
+    },
+    {
+      "date": "2026-10-31",
+      "dayOfYear": 304,
+      "month": 9,
+      "weekday": 6,
+      "count": 14,
+      "commits": 10,
+      "additions": 3330,
+      "deletions": 564
+    },
+    {
+      "date": "2026-11-01",
+      "dayOfYear": 305,
+      "month": 10,
+      "weekday": 0,
+      "count": 8,
+      "commits": 5,
+      "additions": 1106,
+      "deletions": 515
+    },
+    {
+      "date": "2026-11-02",
+      "dayOfYear": 306,
+      "month": 10,
+      "weekday": 1,
+      "count": 2,
+      "commits": 1,
+      "additions": 16,
+      "deletions": 12
+    },
+    {
+      "date": "2026-11-03",
+      "dayOfYear": 307,
+      "month": 10,
+      "weekday": 2,
+      "count": 14,
+      "commits": 14,
+      "additions": 23260,
+      "deletions": 2954
+    },
+    {
+      "date": "2026-11-04",
+      "dayOfYear": 308,
+      "month": 10,
+      "weekday": 3,
+      "count": 5,
+      "commits": 2,
+      "additions": 28,
+      "deletions": 27
+    },
+    {
+      "date": "2026-11-05",
+      "dayOfYear": 309,
+      "month": 10,
+      "weekday": 4,
+      "count": 22,
+      "commits": 13,
+      "additions": 70867,
+      "deletions": 859
+    },
+    {
+      "date": "2026-11-06",
+      "dayOfYear": 310,
+      "month": 10,
+      "weekday": 5,
+      "count": 3,
+      "commits": 2,
+      "additions": 159,
+      "deletions": 55
+    },
+    {
+      "date": "2026-11-07",
+      "dayOfYear": 311,
+      "month": 10,
+      "weekday": 6,
+      "count": 2,
+      "commits": 1,
+      "additions": 36,
+      "deletions": 32
+    },
+    {
+      "date": "2026-11-08",
+      "dayOfYear": 312,
+      "month": 10,
+      "weekday": 0,
+      "count": 10,
+      "commits": 3,
+      "additions": 205,
+      "deletions": 91
+    },
+    {
+      "date": "2026-11-09",
+      "dayOfYear": 313,
+      "month": 10,
+      "weekday": 1,
+      "count": 14,
+      "commits": 10,
+      "additions": 7697,
+      "deletions": 180
+    },
+    {
+      "date": "2026-11-10",
+      "dayOfYear": 314,
+      "month": 10,
+      "weekday": 2,
+      "count": 15,
+      "commits": 1,
+      "additions": 71,
+      "deletions": 67
+    },
+    {
+      "date": "2026-11-11",
+      "dayOfYear": 315,
+      "month": 10,
+      "weekday": 3,
+      "count": 57,
+      "commits": 39,
+      "additions": 29045,
+      "deletions": 2282
+    },
+    {
+      "date": "2026-11-12",
+      "dayOfYear": 316,
+      "month": 10,
+      "weekday": 4,
+      "count": 35,
+      "commits": 6,
+      "additions": 1131,
+      "deletions": 1210
+    },
+    {
+      "date": "2026-11-13",
+      "dayOfYear": 317,
+      "month": 10,
+      "weekday": 5,
+      "count": 36,
+      "commits": 8,
+      "additions": 18147,
+      "deletions": 1213
+    },
+    {
+      "date": "2026-11-14",
+      "dayOfYear": 318,
+      "month": 10,
+      "weekday": 6,
+      "count": 43,
+      "commits": 5,
+      "additions": 375,
+      "deletions": 340
+    },
+    {
+      "date": "2026-11-15",
+      "dayOfYear": 319,
+      "month": 10,
+      "weekday": 0,
+      "count": 22,
+      "commits": 5,
+      "additions": 2007,
+      "deletions": 661
+    },
+    {
+      "date": "2026-11-16",
+      "dayOfYear": 320,
+      "month": 10,
+      "weekday": 1,
+      "count": 41,
+      "commits": 23,
+      "additions": 15274,
+      "deletions": 657
+    },
+    {
+      "date": "2026-11-17",
+      "dayOfYear": 321,
+      "month": 10,
+      "weekday": 2,
+      "count": 61,
+      "commits": 24,
+      "additions": 6162,
+      "deletions": 880
+    },
+    {
+      "date": "2026-11-18",
+      "dayOfYear": 322,
+      "month": 10,
+      "weekday": 3,
+      "count": 85,
+      "commits": 19,
+      "additions": 1404,
+      "deletions": 603
+    },
+    {
+      "date": "2026-11-19",
+      "dayOfYear": 323,
+      "month": 10,
+      "weekday": 4,
+      "count": 13,
+      "commits": 7,
+      "additions": 533,
+      "deletions": 517
+    },
+    {
+      "date": "2026-11-20",
+      "dayOfYear": 324,
+      "month": 10,
+      "weekday": 5,
+      "count": 13,
+      "commits": 5,
+      "additions": 1560,
+      "deletions": 737
+    },
+    {
+      "date": "2026-11-21",
+      "dayOfYear": 325,
+      "month": 10,
+      "weekday": 6,
+      "count": 96,
+      "commits": 38,
+      "additions": 2044,
+      "deletions": 656
+    },
+    {
+      "date": "2026-11-22",
+      "dayOfYear": 326,
+      "month": 10,
+      "weekday": 0,
+      "count": 123,
+      "commits": 9,
+      "additions": 1437,
+      "deletions": 1239
+    },
+    {
+      "date": "2026-11-23",
+      "dayOfYear": 327,
+      "month": 10,
+      "weekday": 1,
+      "count": 107,
+      "commits": 5,
+      "additions": 766,
+      "deletions": 281
+    },
+    {
+      "date": "2026-11-24",
+      "dayOfYear": 328,
+      "month": 10,
+      "weekday": 2,
+      "count": 90,
+      "commits": 42,
+      "additions": 41816,
+      "deletions": 2607
+    },
+    {
+      "date": "2026-11-25",
+      "dayOfYear": 329,
+      "month": 10,
+      "weekday": 3,
+      "count": 65,
+      "commits": 34,
+      "additions": 23897,
+      "deletions": 2257
+    },
+    {
+      "date": "2026-11-26",
+      "dayOfYear": 330,
+      "month": 10,
+      "weekday": 4,
+      "count": 21,
+      "commits": 7,
+      "additions": 1183,
+      "deletions": 444
+    },
+    {
+      "date": "2026-11-27",
+      "dayOfYear": 331,
+      "month": 10,
+      "weekday": 5,
+      "count": 6,
+      "commits": 3,
+      "additions": 508,
+      "deletions": 125
+    },
+    {
+      "date": "2026-11-28",
+      "dayOfYear": 332,
+      "month": 10,
+      "weekday": 6,
+      "count": 71,
+      "commits": 18,
+      "additions": 8660,
+      "deletions": 3521
+    },
+    {
+      "date": "2026-11-29",
+      "dayOfYear": 333,
+      "month": 10,
+      "weekday": 0,
+      "count": 115,
+      "commits": 8,
+      "additions": 19299,
+      "deletions": 329
+    },
+    {
+      "date": "2026-11-30",
+      "dayOfYear": 334,
+      "month": 10,
+      "weekday": 1,
+      "count": 141,
+      "commits": 38,
+      "additions": 16737,
+      "deletions": 1688
+    },
+    {
+      "date": "2026-12-01",
+      "dayOfYear": 335,
+      "month": 11,
+      "weekday": 2,
+      "count": 57,
+      "commits": 21,
+      "additions": 18416,
+      "deletions": 6729
+    },
+    {
+      "date": "2026-12-02",
+      "dayOfYear": 336,
+      "month": 11,
+      "weekday": 3,
+      "count": 128,
+      "commits": 37,
+      "additions": 7438,
+      "deletions": 2131
+    },
+    {
+      "date": "2026-12-03",
+      "dayOfYear": 337,
+      "month": 11,
+      "weekday": 4,
+      "count": 161,
+      "commits": 59,
+      "additions": 9939,
+      "deletions": 4384
+    },
+    {
+      "date": "2026-12-04",
+      "dayOfYear": 338,
+      "month": 11,
+      "weekday": 5,
+      "count": 169,
+      "commits": 89,
+      "additions": 14838,
+      "deletions": 2610
+    },
+    {
+      "date": "2026-12-05",
+      "dayOfYear": 339,
+      "month": 11,
+      "weekday": 6,
+      "count": 91,
+      "commits": 24,
+      "additions": 417,
+      "deletions": 351
+    },
+    {
+      "date": "2026-12-06",
+      "dayOfYear": 340,
+      "month": 11,
+      "weekday": 0,
+      "count": 139,
+      "commits": 25,
+      "additions": 2288,
+      "deletions": 644
+    },
+    {
+      "date": "2026-12-07",
+      "dayOfYear": 341,
+      "month": 11,
+      "weekday": 1,
+      "count": 108,
+      "commits": 9,
+      "additions": 421,
+      "deletions": 180
+    },
+    {
+      "date": "2026-12-08",
+      "dayOfYear": 342,
+      "month": 11,
+      "weekday": 2,
+      "count": 121,
+      "commits": 4,
+      "additions": 566,
+      "deletions": 358
+    },
+    {
+      "date": "2026-12-09",
+      "dayOfYear": 343,
+      "month": 11,
+      "weekday": 3,
+      "count": 97,
+      "commits": 2,
+      "additions": 161,
+      "deletions": 145
+    },
+    {
+      "date": "2026-12-10",
+      "dayOfYear": 344,
+      "month": 11,
+      "weekday": 4,
+      "count": 1,
+      "commits": 1,
+      "additions": 125,
+      "deletions": 109
+    },
+    {
+      "date": "2026-12-11",
+      "dayOfYear": 345,
+      "month": 11,
+      "weekday": 5,
+      "count": 11,
+      "commits": 9,
+      "additions": 9146,
+      "deletions": 611
+    },
+    {
+      "date": "2026-12-12",
+      "dayOfYear": 346,
+      "month": 11,
+      "weekday": 6,
+      "count": 18,
+      "commits": 6,
+      "additions": 576,
+      "deletions": 341
+    },
+    {
+      "date": "2026-12-13",
+      "dayOfYear": 347,
+      "month": 11,
+      "weekday": 0,
+      "count": 3,
+      "commits": 3,
+      "additions": 250,
+      "deletions": 263
+    },
+    {
+      "date": "2026-12-14",
+      "dayOfYear": 348,
+      "month": 11,
+      "weekday": 1,
+      "count": 1,
+      "commits": 1,
+      "additions": 116,
+      "deletions": 112
+    },
+    {
+      "date": "2026-12-15",
+      "dayOfYear": 349,
+      "month": 11,
+      "weekday": 2,
+      "count": 1,
+      "commits": 1,
+      "additions": 90,
+      "deletions": 86
+    },
+    {
+      "date": "2026-12-16",
+      "dayOfYear": 350,
+      "month": 11,
+      "weekday": 3,
+      "count": 2,
+      "commits": 2,
+      "additions": 183,
+      "deletions": 179
+    },
+    {
+      "date": "2026-12-17",
+      "dayOfYear": 351,
+      "month": 11,
+      "weekday": 4,
+      "count": 3,
+      "commits": 3,
+      "additions": 123,
+      "deletions": 119
+    },
+    {
+      "date": "2026-12-18",
+      "dayOfYear": 352,
+      "month": 11,
+      "weekday": 5,
+      "count": 6,
+      "commits": 4,
+      "additions": 156,
+      "deletions": 142
+    },
+    {
+      "date": "2026-12-19",
+      "dayOfYear": 353,
+      "month": 11,
+      "weekday": 6,
+      "count": 4,
+      "commits": 4,
+      "additions": 260,
+      "deletions": 256
+    },
+    {
+      "date": "2026-12-20",
+      "dayOfYear": 354,
+      "month": 11,
+      "weekday": 0,
+      "count": 4,
+      "commits": 4,
+      "additions": 100,
+      "deletions": 124
+    },
+    {
+      "date": "2026-12-21",
+      "dayOfYear": 355,
+      "month": 11,
+      "weekday": 1,
+      "count": 5,
+      "commits": 3,
+      "additions": 224,
+      "deletions": 220
+    },
+    {
+      "date": "2026-12-22",
+      "dayOfYear": 356,
+      "month": 11,
+      "weekday": 2,
+      "count": 3,
+      "commits": 3,
+      "additions": 157,
+      "deletions": 153
+    },
+    {
+      "date": "2026-12-23",
+      "dayOfYear": 357,
+      "month": 11,
+      "weekday": 3,
+      "count": 4,
+      "commits": 3,
+      "additions": 153,
+      "deletions": 149
+    },
+    {
+      "date": "2026-12-24",
+      "dayOfYear": 358,
+      "month": 11,
+      "weekday": 4,
+      "count": 3,
+      "commits": 3,
+      "additions": 214,
+      "deletions": 210
+    },
+    {
+      "date": "2026-12-25",
+      "dayOfYear": 359,
+      "month": 11,
+      "weekday": 5,
+      "count": 3,
+      "commits": 3,
+      "additions": 166,
+      "deletions": 162
+    },
+    {
+      "date": "2026-12-26",
+      "dayOfYear": 360,
+      "month": 11,
+      "weekday": 6,
+      "count": 7,
+      "commits": 4,
+      "additions": 1849,
+      "deletions": 320
+    },
+    {
+      "date": "2026-12-27",
+      "dayOfYear": 361,
+      "month": 11,
+      "weekday": 0,
+      "count": 85,
+      "commits": 17,
+      "additions": 6035,
+      "deletions": 1353
+    },
+    {
+      "date": "2026-12-28",
+      "dayOfYear": 362,
+      "month": 11,
+      "weekday": 1,
+      "count": 9,
+      "commits": 8,
+      "additions": 3991,
+      "deletions": 394
+    },
+    {
+      "date": "2026-12-29",
+      "dayOfYear": 363,
+      "month": 11,
+      "weekday": 2,
+      "count": 33,
+      "commits": 30,
+      "additions": 8456,
+      "deletions": 2688
+    },
+    {
+      "date": "2026-12-30",
+      "dayOfYear": 364,
+      "month": 11,
+      "weekday": 3,
+      "count": 9,
+      "commits": 8,
+      "additions": 3697,
+      "deletions": 279
+    },
+    {
+      "date": "2026-12-31",
+      "dayOfYear": 365,
+      "month": 11,
+      "weekday": 4,
+      "count": 21,
+      "commits": 18,
+      "additions": 2416,
+      "deletions": 423
+    }
+  ]
+}
