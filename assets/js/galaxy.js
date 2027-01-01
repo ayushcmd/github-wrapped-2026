@@ -1,11 +1,14 @@
 /**
- * Subtle Galaxy Particle Background (HTML5 Canvas)
- * Deep-space starfield with faint parallax drift and delicate local constellation links.
- * Restrained by design — supports readability behind transparent glass surfaces.
+ * Dynamic Dune Dust & Spice Atmosphere Controller
+ * Pairs with the photorealistic UHD Dune horizon backdrop:
+ * - GPU-composited mouse + scroll parallax on #dune-parallax
+ * - Volumetric drifting dust ribbons sweeping along the horizon arc
+ * - Layered spice motes & sparse high-altitude stars
  */
 
 export function initGalaxy() {
   const canvas = document.getElementById('galaxy-canvas');
+  const duneLayer = document.getElementById('dune-parallax');
   if (!canvas) return;
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
@@ -15,36 +18,51 @@ export function initGalaxy() {
   let height = 0;
   let dpr = 1;
   let particles = [];
+  let wisps = [];
   let mouse = { x: 0.5, y: 0.5, targetX: 0.5, targetY: 0.5 };
+  let scrollProgress = 0;
   let rafId = null;
 
-  const STAR_PALETTE = [
-    '242, 232, 214', // warm ivory dust
-    '224, 186, 134', // desert sandstone
-    '216, 154, 86',  // Arrakis spice amber
-    '192, 166, 138', // muted dune taupe
+  const DUST_PALETTE = [
+    '246, 236, 218', // pale ivory star/mote
+    '228, 186, 128', // warm sandstone
+    '216, 154, 86',  // Arrakis spice gold
+    '194, 160, 124', // muted ochre dust
   ];
 
-  function createParticles() {
+  function createScene() {
     const area = width * height;
-    const count = Math.min(165, Math.max(72, Math.floor(area / 10500)));
+    const count = Math.min(180, Math.max(85, Math.floor(area / 9500)));
+
     particles = Array.from({ length: count }, (_, idx) => {
-      const layer = idx % 3; // 0 = far haze, 1 = mid dust, 2 = near spice motes
-      const speedFactor = layer === 0 ? 0.14 : layer === 1 ? 0.28 : 0.44;
-      const color = STAR_PALETTE[Math.floor(Math.random() * STAR_PALETTE.length)];
+      const layer = idx % 3; // 0 = high starlight, 1 = mid wind dust, 2 = foreground spice motes
+      const speedFactor = layer === 0 ? 0.05 : layer === 1 ? 0.28 : 0.56;
+      const color = DUST_PALETTE[Math.floor(Math.random() * DUST_PALETTE.length)];
+      const isHorizonMote = layer >= 1 && Math.random() < 0.55;
       return {
         x: Math.random() * width,
-        y: Math.random() * height,
-        vx: speedFactor * (0.75 + Math.random() * 0.45), // gentle desert wind drift left->right
-        vy: -speedFactor * (0.12 + Math.random() * 0.24),
-        radius: layer === 0 ? 0.7 + Math.random() * 0.6 : layer === 1 ? 1.0 + Math.random() * 0.9 : 1.3 + Math.random() * 1.2,
-        alpha: layer === 0 ? 0.18 + Math.random() * 0.18 : layer === 1 ? 0.28 + Math.random() * 0.24 : 0.38 + Math.random() * 0.30,
+        y: isHorizonMote ? height * (0.48 + Math.random() * 0.52) : Math.random() * height,
+        vx: layer === 0 ? speedFactor * 0.35 : speedFactor * (0.72 + Math.random() * 0.55),
+        vy: layer === 0 ? -0.01 : -speedFactor * (0.08 + Math.random() * 0.2),
+        radius: layer === 0 ? 0.55 + Math.random() * 0.6 : layer === 1 ? 0.9 + Math.random() * 0.9 : 1.3 + Math.random() * 1.4,
+        alpha: layer === 0 ? 0.16 + Math.random() * 0.2 : layer === 1 ? 0.22 + Math.random() * 0.22 : 0.28 + Math.random() * 0.3,
         twinklePhase: Math.random() * Math.PI * 2,
-        twinkleSpeed: 0.008 + Math.random() * 0.015,
+        twinkleSpeed: 0.008 + Math.random() * 0.016,
         layer,
         color,
       };
     });
+
+    // Soft volumetric dust wisps drifting slowly across the curved horizon
+    wisps = Array.from({ length: 7 }, (_, i) => ({
+      x: (width / 6) * i - 140,
+      y: height * (0.62 + Math.random() * 0.28),
+      rx: 260 + Math.random() * 240,
+      ry: 55 + Math.random() * 55,
+      vx: 0.14 + Math.random() * 0.22,
+      alpha: 0.028 + Math.random() * 0.032,
+      hue: i % 2 === 0 ? '220, 162, 92' : '176, 118, 62',
+    }));
   }
 
   function resize() {
@@ -56,104 +74,80 @@ export function initGalaxy() {
     canvas.style.width = `${width}px`;
     canvas.style.height = `${height}px`;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    createParticles();
+    createScene();
     if (prefersReduced) drawFrame(true);
+  }
+
+  function updateScroll() {
+    const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+    scrollProgress = Math.min(1, Math.max(0, window.scrollY / maxScroll));
   }
 
   function drawFrame(staticOnly = false) {
     ctx.clearRect(0, 0, width, height);
 
-    // Smooth mouse parallax interpolation
-    mouse.x += (mouse.targetX - mouse.x) * 0.04;
-    mouse.y += (mouse.targetY - mouse.y) * 0.04;
+    mouse.x += (mouse.targetX - mouse.x) * 0.045;
+    mouse.y += (mouse.targetY - mouse.y) * 0.045;
 
-    const parallaxX = (mouse.x - 0.5) * 32;
-    const parallaxY = (mouse.y - 0.5) * 24;
+    const px = (mouse.x - 0.5) * 28;
+    const py = (mouse.y - 0.5) * 18;
+    const scrollShift = scrollProgress * 26;
 
-    // Subtle drifting Arrakis dust haze clouds
-    const g1 = ctx.createRadialGradient(
-      width * 0.22 - parallaxX * 0.6,
-      height * 0.20 - parallaxY * 0.6,
-      10,
-      width * 0.22 - parallaxX * 0.6,
-      height * 0.20 - parallaxY * 0.6,
-      Math.max(width, height) * 0.48
-    );
-    g1.addColorStop(0, 'rgba(196, 132, 62, 0.095)');
-    g1.addColorStop(1, 'rgba(0, 0, 0, 0)');
-    ctx.fillStyle = g1;
-    ctx.fillRect(0, 0, width, height);
+    // Apply smooth GPU parallax to the UHD Dune backdrop image
+    if (duneLayer) {
+      duneLayer.style.transform = `translate3d(${(-px * 0.55).toFixed(2)}px, ${(-py * 0.45 - scrollShift * 0.65).toFixed(2)}px, 0) scale(${(1.06 + scrollProgress * 0.035).toFixed(4)})`;
+    }
 
-    const g2 = ctx.createRadialGradient(
-      width * 0.80 + parallaxX * 0.4,
-      height * 0.72 + parallaxY * 0.4,
-      10,
-      width * 0.80 + parallaxX * 0.4,
-      height * 0.72 + parallaxY * 0.4,
-      Math.max(width, height) * 0.44
-    );
-    g2.addColorStop(0, 'rgba(154, 96, 48, 0.075)');
-    g2.addColorStop(1, 'rgba(0, 0, 0, 0)');
-    ctx.fillStyle = g2;
-    ctx.fillRect(0, 0, width, height);
+    // 1. Drifting volumetric desert dust ribbons
+    for (const w of wisps) {
+      if (!staticOnly) {
+        w.x += w.vx;
+        if (w.x - w.rx > width + 80) w.x = -w.rx - 80;
+      }
+      const grad = ctx.createRadialGradient(w.x, w.y - scrollShift * 0.3, 8, w.x, w.y - scrollShift * 0.3, w.rx);
+      grad.addColorStop(0, `rgba(${w.hue}, ${w.alpha.toFixed(4)})`);
+      grad.addColorStop(0.55, `rgba(${w.hue}, ${(w.alpha * 0.35).toFixed(4)})`);
+      grad.addColorStop(1, 'rgba(0, 0, 0, 0)');
 
-    // Compute screen positions
-    const points = particles.map((p) => {
+      ctx.save();
+      ctx.translate(w.x, w.y - scrollShift * 0.3);
+      ctx.scale(1, w.ry / w.rx);
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(0, 0, w.rx, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    // 2. Layered stars & wind-blown spice motes
+    for (const p of particles) {
       if (!staticOnly) {
         p.x += p.vx;
         p.y += p.vy;
         p.twinklePhase += p.twinkleSpeed;
 
-        if (p.x < -20) p.x = width + 20;
-        if (p.x > width + 20) p.x = -20;
-        if (p.y < -20) p.y = height + 20;
-        if (p.y > height + 20) p.y = -20;
+        if (p.x > width + 24) p.x = -24;
+        if (p.x < -24) p.x = width + 24;
+        if (p.y < -24) p.y = height + 16;
+        if (p.y > height + 24) p.y = -16;
       }
 
-      const depth = p.layer === 0 ? 0.35 : p.layer === 1 ? 0.7 : 1.15;
-      return {
-        p,
-        sx: p.x - parallaxX * depth,
-        sy: p.y - parallaxY * depth,
-      };
-    });
-
-    // Very delicate constellation lines between near-layer particles
-    const maxDist = 112;
-    ctx.lineWidth = 0.6;
-    for (let i = 0; i < points.length; i++) {
-      const a = points[i];
-      if (a.p.layer === 0) continue;
-      for (let j = i + 1; j < points.length; j++) {
-        const b = points[j];
-        if (b.p.layer === 0) continue;
-        const dx = a.sx - b.sx;
-        const dy = a.sy - b.sy;
-        const dist = Math.hypot(dx, dy);
-        if (dist < maxDist) {
-          const lineAlpha = (1 - dist / maxDist) * 0.065;
-          ctx.strokeStyle = `rgba(222, 186, 134, ${lineAlpha.toFixed(4)})`;
-          ctx.beginPath();
-          ctx.moveTo(a.sx, a.sy);
-          ctx.lineTo(b.sx, b.sy);
-          ctx.stroke();
-        }
-      }
-    }
-
-    // Draw stars
-    for (const { p, sx, sy } of points) {
-      const twinkle = 0.72 + Math.sin(p.twinklePhase) * 0.28;
+      const depth = p.layer === 0 ? 0.25 : p.layer === 1 ? 0.65 : 1.15;
+      const sx = p.x - px * depth;
+      const sy = p.y - py * depth;
+      const twinkle = 0.68 + Math.sin(p.twinklePhase) * 0.32;
       const alpha = p.alpha * twinkle;
+
       ctx.fillStyle = `rgba(${p.color}, ${alpha.toFixed(3)})`;
       ctx.beginPath();
       ctx.arc(sx, sy, p.radius, 0, Math.PI * 2);
       ctx.fill();
 
+      // Soft atmospheric halo on nearest spice motes
       if (p.layer === 2 && p.radius > 1.9) {
-        ctx.fillStyle = `rgba(${p.color}, ${(alpha * 0.14).toFixed(3)})`;
+        ctx.fillStyle = `rgba(${p.color}, ${(alpha * 0.16).toFixed(3)})`;
         ctx.beginPath();
-        ctx.arc(sx, sy, p.radius * 3.1, 0, Math.PI * 2);
+        ctx.arc(sx, sy, p.radius * 3.2, 0, Math.PI * 2);
         ctx.fill();
       }
     }
@@ -164,6 +158,7 @@ export function initGalaxy() {
   }
 
   window.addEventListener('resize', resize, { passive: true });
+  window.addEventListener('scroll', updateScroll, { passive: true });
   window.addEventListener(
     'pointermove',
     (e) => {
@@ -173,6 +168,7 @@ export function initGalaxy() {
     { passive: true }
   );
 
+  updateScroll();
   resize();
   if (!prefersReduced) {
     rafId = requestAnimationFrame(() => drawFrame(false));

@@ -23,18 +23,62 @@ body {
   font-size: var(--text-base);
   line-height: var(--leading-normal);
   color: var(--text-primary);
-  background:
-    radial-gradient(ellipse 85% 55% at 16% 6%, rgba(168, 112, 54, 0.17) 0%, transparent 62%),
-    radial-gradient(ellipse 72% 52% at 88% 26%, rgba(126, 78, 40, 0.14) 0%, transparent 60%),
-    radial-gradient(ellipse 80% 62% at 48% 92%, rgba(102, 74, 46, 0.15) 0%, transparent 66%),
-    linear-gradient(180deg, #070605 0%, #0b0806 46%, #060504 100%);
-  background-attachment: fixed;
+  background-color: #050403;
   min-height: 100vh;
   overflow-x: hidden;
   position: relative;
 }
 
-/* Canvas sits behind all UI content */
+/* Photorealistic UHD Dune Horizon Backdrop */
+.dune-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background: #050403;
+}
+
+.dune-backdrop-img {
+  position: absolute;
+  inset: -4%;
+  background: url("../images/dune-horizon.jpg") center bottom / cover no-repeat;
+  transform: translate3d(0, 0, 0) scale(1.06);
+  will-change: transform;
+  opacity: 0.96;
+  filter: contrast(1.04) brightness(0.95);
+  animation: duneBreath 28s ease-in-out infinite alternate;
+}
+
+.dune-rim-glow {
+  position: absolute;
+  left: 50%;
+  bottom: -18%;
+  width: 92vw;
+  height: 52vh;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: radial-gradient(
+    ellipse 58% 48% at 50% 42%,
+    rgba(228, 168, 92, 0.16) 0%,
+    rgba(164, 102, 46, 0.08) 42%,
+    transparent 74%
+  );
+  filter: blur(28px);
+  animation: rimPulse 14s ease-in-out infinite alternate;
+}
+
+@keyframes duneBreath {
+  0% { filter: contrast(1.04) brightness(0.93); }
+  100% { filter: contrast(1.07) brightness(1.03); }
+}
+
+@keyframes rimPulse {
+  0% { opacity: 0.55; transform: translateX(-50%) scale(0.98); }
+  100% { opacity: 0.95; transform: translateX(-50%) scale(1.04); }
+}
+
+/* Canvas sits over the Dune backdrop and behind all UI content */
 #galaxy-canvas {
   position: fixed;
   inset: 0;
@@ -45,14 +89,14 @@ body {
   display: block;
 }
 
-/* Subtle architectural noise vignette over galaxy */
+/* Subtle edge vignette for crisp glass contrast */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background: radial-gradient(circle at 50% 50%, transparent 48%, rgba(6, 4, 3, 0.58) 100%);
+  background: radial-gradient(circle at 50% 58%, transparent 42%, rgba(4, 3, 2, 0.52) 100%);
 }
 
 main,
