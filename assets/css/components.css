@@ -548,6 +548,117 @@ a.repo-name:hover {
   line-height: var(--leading-relaxed);
 }
 
+/* Organization Cards */
+.org-card {
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.024);
+  border: 1px solid var(--glass-border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transition: border-color var(--t-fast), background-color var(--t-fast);
+}
+
+.org-card:hover {
+  border-color: rgba(226, 177, 102, 0.34);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.org-top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.org-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--glass-border);
+  object-fit: cover;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.org-name {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+.org-name:hover {
+  color: #e6ac60;
+}
+
+.org-handle {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-tertiary);
+}
+
+.org-desc {
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  line-height: var(--leading-normal);
+  flex: 1;
+}
+
+.org-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--glass-border-subtle);
+  font-family: var(--font-mono);
+}
+
+.org-stat-val {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+}
+
+.org-stat-lbl {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-tertiary);
+}
+
+.org-loc-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.org-repos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.org-repo-link {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--glass-border);
+  color: var(--text-secondary);
+  transition: color var(--t-fast), border-color var(--t-fast);
+}
+
+.org-repo-link:hover {
+  color: var(--text-primary);
+  border-color: rgba(226, 177, 102, 0.42);
+}
+
 /* Word Pills & Commit Message Samples */
 .pill-cloud {
   display: flex;
