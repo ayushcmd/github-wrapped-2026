@@ -1,7 +1,7 @@
 {
   "meta": {
     "year": 2026,
-    "generatedAt": "2027-01-01T04:36:00.787Z",
+    "generatedAt": "2027-01-01T07:29:24.094Z",
     "timezone": "IST (UTC+05:30)",
     "includesPrivateStats": true,
     "privateReposAnonymized": true
@@ -20,7 +20,7 @@
   "totals": {
     "contributions": 3439,
     "commits": 1523,
-    "timedCommitsParsed": 1268,
+    "timedCommitsParsed": 1271,
     "pullRequests": 309,
     "issues": 109,
     "reviews": 195,
@@ -32,9 +32,10 @@
     "activeRate": 61.6,
     "avgPerActiveDay": 15.3,
     "avgPerCalendarDay": 9.4,
-    "activeRepos2026": 60,
+    "activeRepos2026": 62,
     "publicReposActive": 56,
-    "privateReposActive": 4
+    "privateReposActive": 6,
+    "organizationsCount": 3
   },
   "archetype": {
     "title": "Streak Architect",
@@ -173,10 +174,10 @@
       "contributions": 1336,
       "activeDays": 30,
       "silentDays": 0,
-      "commits": 395,
-      "additions": 295430,
+      "commits": 397,
+      "additions": 295478,
       "deletions": 27039,
-      "net": 268391,
+      "net": 268439,
       "peakDay": {
         "date": "2026-11-30",
         "count": 141
@@ -219,8 +220,8 @@
     "peakHour": {
       "hour": 9,
       "label": "09:00",
-      "commits": 156,
-      "additions": 65291,
+      "commits": 157,
+      "additions": 65335,
       "deletions": 7891
     },
     "weekdayContributions": 2363,
@@ -228,13 +229,13 @@
     "weekendShare": 31
   },
   "loc": {
-    "additions": 1907676,
+    "additions": 1907768,
     "deletions": 1307954,
-    "net": 599722,
-    "totalChurn": 3215630,
+    "net": 599814,
+    "totalChurn": 3215722,
     "deletionRatio": 0.69,
-    "filesChanged": 25184,
-    "avgPerCommit": 2536,
+    "filesChanged": 25195,
+    "avgPerCommit": 2530,
     "largestCommit": {
       "date": "2026-03-10",
       "additions": 1243420,
@@ -243,8 +244,8 @@
       "filesChanged": 8499
     },
     "sizeBuckets": {
-      "tiny": 374,
-      "small": 192,
+      "tiny": 375,
+      "small": 194,
       "medium": 293,
       "large": 293,
       "massive": 116
@@ -254,8 +255,8 @@
     "lateNightCommits": 111,
     "lateNightShare": 9,
     "earlyBirdCommits": 197,
-    "workdayCommits": 715,
-    "eveningCommits": 239,
+    "workdayCommits": 716,
+    "eveningCommits": 241,
     "hourly": [
       {
         "hour": 0,
@@ -323,8 +324,8 @@
       {
         "hour": 9,
         "label": "09:00",
-        "commits": 156,
-        "additions": 65291,
+        "commits": 157,
+        "additions": 65335,
         "deletions": 7891
       },
       {
@@ -386,8 +387,8 @@
       {
         "hour": 18,
         "label": "18:00",
-        "commits": 83,
-        "additions": 16224,
+        "commits": 85,
+        "additions": 16272,
         "deletions": 4892
       },
       {
@@ -563,7 +564,7 @@
         16,
         25,
         4,
-        6,
+        8,
         11,
         15,
         17,
@@ -606,7 +607,7 @@
         2,
         25,
         24,
-        34,
+        35,
         19,
         7,
         19,
@@ -957,10 +958,10 @@
       "contributions": 1336,
       "activeDays": 30,
       "silentDays": 0,
-      "commits": 395,
-      "additions": 295430,
+      "commits": 397,
+      "additions": 295478,
       "deletions": 27039,
-      "net": 268391,
+      "net": 268439,
       "peakDay": {
         "date": "2026-11-30",
         "count": 141
@@ -973,10 +974,10 @@
       "contributions": 1307,
       "activeDays": 31,
       "silentDays": 0,
-      "commits": 408,
-      "additions": 92967,
+      "commits": 409,
+      "additions": 93011,
       "deletions": 26225,
-      "net": 66742,
+      "net": 66786,
       "peakDay": {
         "date": "2026-12-04",
         "count": 169
@@ -1013,7 +1014,7 @@
       "contributions": 2763,
       "activeDays": 76,
       "silentDays": 16,
-      "additions": 573586,
+      "additions": 573678,
       "deletions": 57427
     }
   ],
@@ -1042,8 +1043,8 @@
     {
       "name": "HTML",
       "color": "#e34c26",
-      "bytes": 986783,
-      "repos": 32,
+      "bytes": 986911,
+      "repos": 34,
       "share": 5.2
     },
     {
@@ -1087,6 +1088,139 @@
       "bytes": 137667,
       "repos": 1,
       "share": 0.7
+    }
+  ],
+  "organizations": [
+    {
+      "login": "PortfolioStore99",
+      "name": "PortfolioStore 99",
+      "description": "Premium portfolio website templates for developers, designers, and creators.",
+      "url": "https://github.com/PortfolioStore99",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/345236683?v=4",
+      "totalRepos": 4,
+      "publicRepos": 2,
+      "privateRepos": 2,
+      "activeRepos2026": 2,
+      "stars": 197,
+      "forks": 0,
+      "commits": 29,
+      "additions": 10107,
+      "deletions": 8895,
+      "topLanguages": [
+        "JavaScript"
+      ],
+      "topPublicRepos": [
+        {
+          "name": "PortfolioStore99-Promotional",
+          "url": "https://github.com/PortfolioStore99/PortfolioStore99-Promotional",
+          "stars": 196,
+          "commits": 28,
+          "language": "Other",
+          "languageColor": "#6e7681"
+        },
+        {
+          "name": ".github",
+          "url": "https://github.com/PortfolioStore99/.github",
+          "stars": 1,
+          "commits": 1,
+          "language": "Other",
+          "languageColor": "#6e7681"
+        }
+      ]
+    },
+    {
+      "login": "Readmify",
+      "name": "Readmify — Craft, build, and automate.",
+      "description": "Build and orchestrate workflows, craft READMEs that stand out, and elevate your Markdown with templates, SVG components, and automated developer tools.",
+      "url": "https://github.com/Readmify",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/354474526?v=4",
+      "totalRepos": 13,
+      "publicRepos": 12,
+      "privateRepos": 1,
+      "activeRepos2026": 8,
+      "stars": 85,
+      "forks": 3,
+      "commits": 43,
+      "additions": 27812,
+      "deletions": 2083,
+      "topLanguages": [
+        "JavaScript",
+        "Python",
+        "HTML"
+      ],
+      "topPublicRepos": [
+        {
+          "name": "ascii-generator",
+          "url": "https://github.com/Readmify/ascii-generator",
+          "stars": 15,
+          "commits": 1,
+          "language": "JavaScript",
+          "languageColor": "#f1e05a"
+        },
+        {
+          "name": "contribution-painter",
+          "url": "https://github.com/Readmify/contribution-painter",
+          "stars": 13,
+          "commits": 1,
+          "language": "JavaScript",
+          "languageColor": "#f1e05a"
+        },
+        {
+          "name": "render-awake",
+          "url": "https://github.com/Readmify/render-awake",
+          "stars": 10,
+          "commits": 1,
+          "language": "JavaScript",
+          "languageColor": "#f1e05a"
+        }
+      ]
+    },
+    {
+      "login": "StrangeTech-Solutions",
+      "name": "StrangeTech Solutions",
+      "description": "Websites, domain, hosting and maintenance support for local businesses",
+      "url": "https://github.com/StrangeTech-Solutions",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/375509051?v=4",
+      "totalRepos": 15,
+      "publicRepos": 14,
+      "privateRepos": 1,
+      "activeRepos2026": 4,
+      "stars": 0,
+      "forks": 0,
+      "commits": 20,
+      "additions": 5653,
+      "deletions": 270,
+      "topLanguages": [
+        "HTML",
+        "CSS",
+        "TypeScript"
+      ],
+      "topPublicRepos": [
+        {
+          "name": "strangetech-solutions",
+          "url": "https://github.com/StrangeTech-Solutions/strangetech-solutions",
+          "stars": 0,
+          "commits": 10,
+          "language": "HTML",
+          "languageColor": "#e34c26"
+        },
+        {
+          "name": ".github",
+          "url": "https://github.com/StrangeTech-Solutions/.github",
+          "stars": 0,
+          "commits": 8,
+          "language": "Other",
+          "languageColor": "#6e7681"
+        },
+        {
+          "name": "pharma-sample-6",
+          "url": "https://github.com/StrangeTech-Solutions/pharma-sample-6",
+          "stars": 0,
+          "commits": 1,
+          "language": "CSS",
+          "languageColor": "#663399"
+        }
+      ]
     }
   ],
   "repos": [
@@ -1213,7 +1347,7 @@
       "isFork": false,
       "language": "Other",
       "languageColor": "#6e7681",
-      "stars": 195,
+      "stars": 196,
       "forks": 0,
       "commits": 28,
       "graphqlContributions": 45,
@@ -1289,7 +1423,7 @@
       "isFork": false,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 50,
+      "stars": 52,
       "forks": 0,
       "commits": 16,
       "graphqlContributions": 35,
@@ -4570,8 +4704,8 @@
       "month": 10,
       "weekday": 2,
       "count": 15,
-      "commits": 1,
-      "additions": 71,
+      "commits": 3,
+      "additions": 119,
       "deletions": 67
     },
     {
@@ -5080,8 +5214,8 @@
       "month": 11,
       "weekday": 4,
       "count": 21,
-      "commits": 18,
-      "additions": 2416,
+      "commits": 19,
+      "additions": 2460,
       "deletions": 423
     }
   ]

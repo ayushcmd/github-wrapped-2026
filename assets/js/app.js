@@ -403,6 +403,56 @@ function renderReposAndLanguages(data) {
     )
     .join('');
 
+  // Organizations
+  const orgGrid = document.getElementById('org-grid');
+  const orgPill = document.getElementById('orgs-count-pill');
+  const orgs = data.organizations || [];
+  if (orgPill) orgPill.textContent = `${orgs.length} ${orgs.length === 1 ? 'org' : 'orgs'}`;
+  if (orgGrid) {
+    if (!orgs.length) {
+      orgGrid.innerHTML = '<div class="panel-subtitle">No organizations found for this account.</div>';
+    } else {
+      orgGrid.innerHTML = orgs
+        .map((o) => {
+          const topLinks = (o.topPublicRepos || [])
+            .map((r) => `<a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer" class="org-repo-link">${escapeHtml(r.name)}</a>`)
+            .join('');
+          const langs = (o.topLanguages || []).join(' / ') || 'Mixed';
+          return `
+            <article class="org-card">
+              <div class="org-top">
+                <img src="${escapeHtml(o.avatarUrl)}" alt="${escapeHtml(o.login)} logo" class="org-avatar">
+                <div style="min-width: 0;">
+                  <a href="${escapeHtml(o.url)}" target="_blank" rel="noopener noreferrer" class="org-name">${escapeHtml(o.name)}</a>
+                  <div class="org-handle">@${escapeHtml(o.login)}</div>
+                </div>
+              </div>
+              <p class="org-desc">${escapeHtml(o.description || 'GitHub organization.')}</p>
+              <div class="org-stats">
+                <div>
+                  <div class="org-stat-val">${fmtNum(o.stars)}</div>
+                  <div class="org-stat-lbl">Stars</div>
+                </div>
+                <div>
+                  <div class="org-stat-val">${fmtNum(o.activeRepos2026)}/${fmtNum(o.totalRepos)}</div>
+                  <div class="org-stat-lbl">2026 Repos</div>
+                </div>
+                <div>
+                  <div class="org-stat-val">${fmtNum(o.commits)}</div>
+                  <div class="org-stat-lbl">Commits</div>
+                </div>
+              </div>
+              <div class="org-loc-row">
+                <span>${escapeHtml(langs)}</span>
+                <span><span class="loc-add">+${fmtCompact(o.additions)}</span> / <span class="loc-del">-${fmtCompact(o.deletions)}</span></span>
+              </div>
+              ${topLinks ? `<div class="org-repos">${topLinks}</div>` : ''}
+            </article>`;
+        })
+        .join('');
+    }
+  }
+
   // Commit Vocabulary
   const wordCloud = document.getElementById('word-cloud');
   if (data.commitHabits.topWords?.length) {

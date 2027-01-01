@@ -80,6 +80,38 @@ function main() {
         createdAt
         followers { totalCount }
         following { totalCount }
+        organizations(first: 50) {
+          totalCount
+          nodes {
+            login
+            name
+            description
+            url
+            avatarUrl
+            repositories(first: 100, orderBy: { field: PUSHED_AT, direction: DESC }) {
+              totalCount
+              nodes {
+                nameWithOwner
+                name
+                description
+                isPrivate
+                isFork
+                url
+                pushedAt
+                stargazerCount
+                forkCount
+                primaryLanguage { name color }
+                languages(first: 8, orderBy: { field: SIZE, direction: DESC }) {
+                  edges {
+                    size
+                    node { name color }
+                  }
+                }
+                defaultBranchRef { name }
+              }
+            }
+          }
+        }
         repositories(first: 100, ownerAffiliations: [OWNER, COLLABORATOR], orderBy: { field: PUSHED_AT, direction: DESC }) {
           totalCount
           nodes {
@@ -173,6 +205,47 @@ function main() {
     const pushedYear = repo.pushedAt ? new Date(repo.pushedAt).getUTCFullYear() : 0;
     if (pushedYear >= YEAR) {
       addRepo(repo, 0);
+    }
+  }
+  const orgNodes = viewer.organizations?.nodes || [];
+  const orgIndex = new Map();
+  for (const org of orgNodes) {
+    orgIndex.set(org.login.toLowerCase(), {
+      login: org.login,
+      name: org.name || org.login,
+      description: (org.description || '').trim(),
+      url: org.url,
+      avatarUrl: org.avatarUrl,
+      totalRepos: org.repositories?.totalCount || 0,
+      publicRepos: 0,
+      privateRepos: 0,
+      activeRepos2026: 0,
+      stars: 0,
+      forks: 0,
+      commits: 0,
+      additions: 0,
+      deletions: 0,
+      languages: new Map(),
+      topPublicRepos: [],
+    });
+    for (const repo of org.repositories?.nodes || []) {
+      const entry = orgIndex.get(org.login.toLowerCase());
+      if (repo.isPrivate) entry.privateRepos += 1;
+      else {
+        entry.publicRepos += 1;
+        entry.stars += repo.stargazerCount || 0;
+        entry.forks += repo.forkCount || 0;
+      }
+      if (repo.primaryLanguage?.name) {
+        entry.languages.set(
+          repo.primaryLanguage.name,
+          (entry.languages.get(repo.primaryLanguage.name) || 0) + 1
+        );
+      }
+      const pushedYear = repo.pushedAt ? new Date(repo.pushedAt).getUTCFullYear() : 0;
+      if (pushedYear >= YEAR) {
+        addRepo(repo, 0);
+      }
     }
   }
 
@@ -308,6 +381,24 @@ function main() {
     }
 
     if (hasActivity) {
+      const ownerKey = (owner || '').toLowerCase();
+      if (orgIndex.has(ownerKey)) {
+        const orgEntry = orgIndex.get(ownerKey);
+        orgEntry.activeRepos2026 += 1;
+        orgEntry.commits += repoNonMergeCommits || repo.graphqlContributions;
+        orgEntry.additions += repoAdditions;
+        orgEntry.deletions += repoDeletions;
+        if (!repo.isPrivate) {
+          orgEntry.topPublicRepos.push({
+            name: repo.name,
+            url: repo.url,
+            stars: repo.stargazerCount || 0,
+            commits: repoNonMergeCommits || repo.graphqlContributions,
+            language: repo.primaryLanguage?.name || 'Other',
+            languageColor: repo.primaryLanguage?.color || '#6e7681',
+          });
+        }
+      }
       repoStats.push({
         name: displayLabel,
         fullName: repo.isPrivate ? displayLabel : repo.nameWithOwner,
@@ -667,6 +758,7 @@ function main() {
       activeRepos2026: repoStats.length,
       publicReposActive: publicRepoCount,
       privateReposActive: privateRepoCount,
+      organizationsCount: orgIndex.size,
     },
     archetype,
     streaks: {
@@ -720,6 +812,31 @@ function main() {
     monthly,
     quarterly,
     languages,
+    organizations: [...orgIndex.values()]
+      .map((o) => ({
+        login: o.login,
+        name: o.name,
+        description: o.description,
+        url: o.url,
+        avatarUrl: o.avatarUrl,
+        totalRepos: o.totalRepos,
+        publicRepos: o.publicRepos,
+        privateRepos: o.privateRepos,
+        activeRepos2026: o.activeRepos2026,
+        stars: o.stars,
+        forks: o.forks,
+        commits: o.commits,
+        additions: o.additions,
+        deletions: o.deletions,
+        topLanguages: [...o.languages.entries()]
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 3)
+          .map(([name]) => name),
+        topPublicRepos: o.topPublicRepos
+          .sort((a, b) => b.stars - a.stars || b.commits - a.commits)
+          .slice(0, 3),
+      }))
+      .sort((a, b) => b.stars - a.stars || b.commits - a.commits),
     repos: sortedRepos.slice(0, 18),
     daily,
   };
