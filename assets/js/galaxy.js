@@ -19,29 +19,28 @@ export function initGalaxy() {
   let rafId = null;
 
   const STAR_PALETTE = [
-    '238, 243, 255', // cool white
-    '176, 206, 255', // pale blue
-    '162, 224, 182', // faint emerald star
-    '204, 198, 255', // muted starlight iris
+    '242, 232, 214', // warm ivory dust
+    '224, 186, 134', // desert sandstone
+    '216, 154, 86',  // Arrakis spice amber
+    '192, 166, 138', // muted dune taupe
   ];
 
   function createParticles() {
     const area = width * height;
-    const count = Math.min(135, Math.max(58, Math.floor(area / 12500)));
+    const count = Math.min(165, Math.max(72, Math.floor(area / 10500)));
     particles = Array.from({ length: count }, (_, idx) => {
-      const layer = idx % 3; // 0 = far, 1 = mid, 2 = near
-      const speedFactor = layer === 0 ? 0.08 : layer === 1 ? 0.16 : 0.28;
-      const angle = Math.random() * Math.PI * 2;
+      const layer = idx % 3; // 0 = far haze, 1 = mid dust, 2 = near spice motes
+      const speedFactor = layer === 0 ? 0.14 : layer === 1 ? 0.28 : 0.44;
       const color = STAR_PALETTE[Math.floor(Math.random() * STAR_PALETTE.length)];
       return {
         x: Math.random() * width,
         y: Math.random() * height,
-        vx: Math.cos(angle) * speedFactor,
-        vy: Math.sin(angle) * speedFactor - (layer === 2 ? 0.03 : 0.01),
-        radius: layer === 0 ? 0.7 + Math.random() * 0.6 : layer === 1 ? 1.0 + Math.random() * 0.8 : 1.4 + Math.random() * 1.1,
-        alpha: layer === 0 ? 0.22 + Math.random() * 0.22 : layer === 1 ? 0.34 + Math.random() * 0.28 : 0.45 + Math.random() * 0.34,
+        vx: speedFactor * (0.75 + Math.random() * 0.45), // gentle desert wind drift left->right
+        vy: -speedFactor * (0.12 + Math.random() * 0.24),
+        radius: layer === 0 ? 0.7 + Math.random() * 0.6 : layer === 1 ? 1.0 + Math.random() * 0.9 : 1.3 + Math.random() * 1.2,
+        alpha: layer === 0 ? 0.18 + Math.random() * 0.18 : layer === 1 ? 0.28 + Math.random() * 0.24 : 0.38 + Math.random() * 0.30,
         twinklePhase: Math.random() * Math.PI * 2,
-        twinkleSpeed: 0.008 + Math.random() * 0.016,
+        twinkleSpeed: 0.008 + Math.random() * 0.015,
         layer,
         color,
       };
@@ -71,29 +70,29 @@ export function initGalaxy() {
     const parallaxX = (mouse.x - 0.5) * 32;
     const parallaxY = (mouse.y - 0.5) * 24;
 
-    // Subtle drifting galaxy dust band
+    // Subtle drifting Arrakis dust haze clouds
     const g1 = ctx.createRadialGradient(
-      width * 0.25 - parallaxX * 0.6,
-      height * 0.22 - parallaxY * 0.6,
+      width * 0.22 - parallaxX * 0.6,
+      height * 0.20 - parallaxY * 0.6,
       10,
-      width * 0.25 - parallaxX * 0.6,
-      height * 0.22 - parallaxY * 0.6,
-      Math.max(width, height) * 0.45
+      width * 0.22 - parallaxX * 0.6,
+      height * 0.20 - parallaxY * 0.6,
+      Math.max(width, height) * 0.48
     );
-    g1.addColorStop(0, 'rgba(72, 118, 194, 0.065)');
+    g1.addColorStop(0, 'rgba(196, 132, 62, 0.095)');
     g1.addColorStop(1, 'rgba(0, 0, 0, 0)');
     ctx.fillStyle = g1;
     ctx.fillRect(0, 0, width, height);
 
     const g2 = ctx.createRadialGradient(
-      width * 0.78 + parallaxX * 0.4,
-      height * 0.68 + parallaxY * 0.4,
+      width * 0.80 + parallaxX * 0.4,
+      height * 0.72 + parallaxY * 0.4,
       10,
-      width * 0.78 + parallaxX * 0.4,
-      height * 0.68 + parallaxY * 0.4,
-      Math.max(width, height) * 0.42
+      width * 0.80 + parallaxX * 0.4,
+      height * 0.72 + parallaxY * 0.4,
+      Math.max(width, height) * 0.44
     );
-    g2.addColorStop(0, 'rgba(63, 185, 80, 0.045)');
+    g2.addColorStop(0, 'rgba(154, 96, 48, 0.075)');
     g2.addColorStop(1, 'rgba(0, 0, 0, 0)');
     ctx.fillStyle = g2;
     ctx.fillRect(0, 0, width, height);
@@ -132,8 +131,8 @@ export function initGalaxy() {
         const dy = a.sy - b.sy;
         const dist = Math.hypot(dx, dy);
         if (dist < maxDist) {
-          const lineAlpha = (1 - dist / maxDist) * 0.075;
-          ctx.strokeStyle = `rgba(182, 206, 240, ${lineAlpha.toFixed(4)})`;
+          const lineAlpha = (1 - dist / maxDist) * 0.065;
+          ctx.strokeStyle = `rgba(222, 186, 134, ${lineAlpha.toFixed(4)})`;
           ctx.beginPath();
           ctx.moveTo(a.sx, a.sy);
           ctx.lineTo(b.sx, b.sy);

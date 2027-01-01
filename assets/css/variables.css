@@ -57,47 +57,47 @@
   --radius-xl: 18px;
   --radius-full: 9999px;
 
-  /* Obsidian deep-space palette (never white) */
-  --bg-void: #03050a;
-  --bg-deep: #060911;
-  --bg-elevated: #0b101b;
+  /* Dune / Arrakis deep obsidian-sand palette (zero blue) */
+  --bg-void: #070605;
+  --bg-deep: #0b0907;
+  --bg-elevated: #14100c;
 
-  /* Dynamic transparent glassmorphism */
-  --glass-bg: rgba(10, 14, 23, 0.36);
-  --glass-bg-strong: rgba(10, 14, 23, 0.56);
-  --glass-bg-hover: rgba(16, 22, 35, 0.48);
-  --glass-bg-nav: rgba(6, 9, 17, 0.52);
-  --glass-border: rgba(255, 255, 255, 0.085);
-  --glass-border-hover: rgba(255, 255, 255, 0.19);
-  --glass-border-subtle: rgba(255, 255, 255, 0.055);
+  /* Dynamic transparent smoked glassmorphism */
+  --glass-bg: rgba(18, 14, 10, 0.38);
+  --glass-bg-strong: rgba(18, 14, 10, 0.58);
+  --glass-bg-hover: rgba(26, 20, 14, 0.50);
+  --glass-bg-nav: rgba(11, 9, 7, 0.56);
+  --glass-border: rgba(242, 224, 196, 0.095);
+  --glass-border-hover: rgba(242, 224, 196, 0.21);
+  --glass-border-subtle: rgba(242, 224, 196, 0.06);
   --glass-blur: 18px;
   --glass-blur-heavy: 24px;
-  --glass-inset: inset 0 1px 0 0 rgba(255, 255, 255, 0.09);
+  --glass-inset: inset 0 1px 0 0 rgba(255, 240, 214, 0.09);
 
-  /* Typography colors */
-  --text-primary: #eef3f9;
-  --text-secondary: #98a4b5;
-  --text-tertiary: #667387;
-  --text-muted: #4b5566;
+  /* Typography colors (warm chalk & sandstone) */
+  --text-primary: #f2ece1;
+  --text-secondary: #a89d8e;
+  --text-tertiary: #746a5d;
+  --text-muted: #524a40;
 
-  /* Restrained accent tokens */
-  --accent-emerald: #3fb950;
-  --accent-emerald-soft: rgba(63, 185, 80, 0.14);
-  --accent-blue: #58a6ff;
-  --accent-blue-soft: rgba(88, 166, 255, 0.13);
-  --accent-slate: #94a3b8;
-  --accent-amber: #d29922;
-  --accent-amber-soft: rgba(210, 153, 34, 0.13);
-  --accent-rose: #d96b7c;
-  --accent-rose-soft: rgba(217, 107, 124, 0.13);
-  --accent-iris: #9b8ce8;
+  /* Dune accent tokens */
+  --accent-emerald: #d89a56;          /* primary spice amber */
+  --accent-emerald-soft: rgba(216, 154, 86, 0.14);
+  --accent-blue: #c8b08a;             /* warm dune sand */
+  --accent-blue-soft: rgba(200, 176, 138, 0.13);
+  --accent-slate: #9c8f7e;
+  --accent-amber: #e2b166;
+  --accent-amber-soft: rgba(226, 177, 102, 0.14);
+  --accent-rose: #c96f5b;             /* terracotta rust */
+  --accent-rose-soft: rgba(201, 111, 91, 0.14);
+  --accent-iris: #9c8068;
 
-  /* Heatmap intensity levels (dark-space emerald) */
-  --heat-0: rgba(255, 255, 255, 0.045);
-  --heat-1: rgba(27, 94, 48, 0.72);
-  --heat-2: rgba(38, 134, 65, 0.80);
-  --heat-3: rgba(52, 174, 79, 0.88);
-  --heat-4: rgba(74, 214, 103, 0.96);
+  /* Heatmap intensity levels (Arrakis spice ramp) */
+  --heat-0: rgba(242, 224, 196, 0.048);
+  --heat-1: rgba(102, 68, 34, 0.78);
+  --heat-2: rgba(148, 97, 45, 0.84);
+  --heat-3: rgba(196, 134, 62, 0.90);
+  --heat-4: rgba(235, 176, 94, 0.98);
 
   /* Shadows */
   --shadow-glass: 0 10px 36px rgba(0, 0, 0, 0.42);

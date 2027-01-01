@@ -65,8 +65,8 @@ export function renderAllCharts(data) {
           itemStyle: {
             borderRadius: [4, 4, 0, 0],
             color: new window.echarts.graphic.LinearGradient(0, 0, 0, 1, [
-              { offset: 0, color: 'rgba(76, 199, 100, 0.85)' },
-              { offset: 1, color: 'rgba(38, 134, 65, 0.35)' },
+              { offset: 0, color: 'rgba(226, 170, 96, 0.88)' },
+              { offset: 1, color: 'rgba(130, 84, 38, 0.36)' },
             ]),
           },
         },
@@ -79,7 +79,7 @@ export function renderAllCharts(data) {
           symbolSize: 6,
           data: data.monthly.map((m) => m.activeDays),
           lineStyle: { color: CHART_COLORS.blue, width: 2 },
-          itemStyle: { color: CHART_COLORS.blue, borderColor: '#070a12', borderWidth: 1.5 },
+          itemStyle: { color: CHART_COLORS.blue, borderColor: '#0e0b08', borderWidth: 1.5 },
         },
       ],
     });
@@ -134,8 +134,8 @@ export function renderAllCharts(data) {
           lineStyle: { color: CHART_COLORS.blue, width: 2 },
           areaStyle: {
             color: new window.echarts.graphic.LinearGradient(0, 0, 0, 1, [
-              { offset: 0, color: 'rgba(88, 166, 255, 0.28)' },
-              { offset: 1, color: 'rgba(88, 166, 255, 0.01)' },
+              { offset: 0, color: 'rgba(216, 154, 86, 0.30)' },
+              { offset: 1, color: 'rgba(216, 154, 86, 0.01)' },
             ]),
           },
         },
@@ -182,10 +182,10 @@ export function renderAllCharts(data) {
               borderRadius: [3, 3, 0, 0],
               color:
                 h.hour === peakHour
-                  ? CHART_COLORS.emerald
+                  ? CHART_COLORS.amber
                   : h.hour >= 22 || h.hour < 4
-                    ? 'rgba(155, 140, 232, 0.72)'
-                    : 'rgba(88, 166, 255, 0.56)',
+                    ? 'rgba(166, 118, 72, 0.72)'
+                    : 'rgba(200, 176, 138, 0.56)',
             },
           })),
         },
@@ -228,7 +228,7 @@ export function renderAllCharts(data) {
             value: w.contributions,
             itemStyle: {
               borderRadius: [4, 4, 0, 0],
-              color: w.index === 0 || w.index === 6 ? 'rgba(210, 153, 34, 0.65)' : 'rgba(88, 166, 255, 0.68)',
+              color: w.index === 0 || w.index === 6 ? 'rgba(216, 154, 86, 0.78)' : 'rgba(200, 176, 138, 0.58)',
             },
           })),
         },
@@ -289,9 +289,9 @@ export function renderAllCharts(data) {
           itemStyle: {
             color: (params) => {
               const ratio = params.value[2] / maxCount;
-              if (ratio > 0.7) return 'rgba(76, 199, 100, 0.92)';
-              if (ratio > 0.4) return 'rgba(88, 166, 255, 0.80)';
-              return 'rgba(132, 164, 214, 0.48)';
+              if (ratio > 0.7) return 'rgba(235, 176, 94, 0.94)';
+              if (ratio > 0.4) return 'rgba(196, 134, 62, 0.80)';
+              return 'rgba(168, 140, 108, 0.48)';
             },
             borderColor: 'rgba(255,255,255,0.12)',
             borderWidth: 1,
@@ -313,7 +313,7 @@ export function renderAllCharts(data) {
         formatter: (params) => {
           const q = data.quarterly[params[0].dataIndex];
           const net = q.additions - q.deletions;
-          return `${q.label} 2026<br/>Added: <span style="color:#67d478">+${fmtNum(q.additions)}</span><br/>Deleted: <span style="color:#e48c99">-${fmtNum(q.deletions)}</span><br/>Net: ${net >= 0 ? '+' : ''}${fmtNum(net)}`;
+          return `${q.label} 2026<br/>Added: <span style="color:#e2b166">+${fmtNum(q.additions)}</span><br/>Deleted: <span style="color:#d9826d">-${fmtNum(q.deletions)}</span><br/>Net: ${net >= 0 ? '+' : ''}${fmtNum(net)}`;
         },
       },
       legend: {
@@ -343,7 +343,7 @@ export function renderAllCharts(data) {
           stack: 'loc',
           barMaxWidth: 44,
           data: data.quarterly.map((q) => q.additions),
-          itemStyle: { color: 'rgba(76, 199, 100, 0.78)', borderRadius: [4, 4, 0, 0] },
+          itemStyle: { color: 'rgba(216, 154, 86, 0.82)', borderRadius: [4, 4, 0, 0] },
         },
         {
           name: 'Deletions',
@@ -351,7 +351,7 @@ export function renderAllCharts(data) {
           stack: 'loc',
           barMaxWidth: 44,
           data: data.quarterly.map((q) => -q.deletions),
-          itemStyle: { color: 'rgba(217, 107, 124, 0.74)', borderRadius: [0, 0, 4, 4] },
+          itemStyle: { color: 'rgba(201, 111, 91, 0.76)', borderRadius: [0, 0, 4, 4] },
         },
       ],
     });
@@ -362,11 +362,11 @@ export function renderAllCharts(data) {
   if (sizeChart) {
     const b = data.loc.sizeBuckets;
     const rows = [
-      { label: 'Massive (>1k)', value: b.massive, color: 'rgba(217, 107, 124, 0.78)' },
-      { label: 'Large (201-1k)', value: b.large, color: 'rgba(210, 153, 34, 0.78)' },
-      { label: 'Medium (51-200)', value: b.medium, color: 'rgba(155, 140, 232, 0.76)' },
-      { label: 'Small (11-50)', value: b.small, color: 'rgba(88, 166, 255, 0.78)' },
-      { label: 'Tiny (<=10)', value: b.tiny, color: 'rgba(76, 199, 100, 0.78)' },
+      { label: 'Massive (>1k)', value: b.massive, color: 'rgba(201, 111, 91, 0.80)' },
+      { label: 'Large (201-1k)', value: b.large, color: 'rgba(216, 154, 86, 0.82)' },
+      { label: 'Medium (51-200)', value: b.medium, color: 'rgba(182, 146, 98, 0.78)' },
+      { label: 'Small (11-50)', value: b.small, color: 'rgba(200, 176, 138, 0.76)' },
+      { label: 'Tiny (<=10)', value: b.tiny, color: 'rgba(138, 122, 102, 0.78)' },
     ];
     sizeChart.setOption({
       animationDuration: 600,

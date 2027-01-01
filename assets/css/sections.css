@@ -71,13 +71,13 @@
   border-radius: var(--radius-sm);
   font-size: var(--text-sm);
   font-weight: var(--font-medium);
-  color: #06100a;
-  background: #52c967;
+  color: #120c06;
+  background: #d89a56;
   transition: background-color var(--t-fast), transform var(--t-fast);
 }
 
 .btn-primary:hover {
-  background: #67d67a;
+  background: #e5ad6a;
   transform: translateY(-1px);
 }
 

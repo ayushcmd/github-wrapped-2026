@@ -55,7 +55,7 @@
   padding: 2px 7px;
   border-radius: var(--radius-full);
   background: var(--accent-emerald-soft);
-  border: 1px solid rgba(63, 185, 80, 0.24);
+  border: 1px solid rgba(216, 154, 86, 0.28);
   letter-spacing: 0.04em;
 }
 
@@ -130,7 +130,7 @@
   top: var(--nav-height);
   inset-inline: 0;
   z-index: var(--z-drawer);
-  background: rgba(6, 9, 17, 0.88);
+  background: rgba(11, 9, 7, 0.90);
   backdrop-filter: blur(22px);
   -webkit-backdrop-filter: blur(22px);
   border-bottom: 1px solid var(--glass-border);

@@ -24,10 +24,10 @@ body {
   line-height: var(--leading-normal);
   color: var(--text-primary);
   background:
-    radial-gradient(ellipse 80% 55% at 18% 8%, rgba(36, 56, 94, 0.19) 0%, transparent 65%),
-    radial-gradient(ellipse 70% 50% at 86% 24%, rgba(24, 68, 52, 0.14) 0%, transparent 62%),
-    radial-gradient(ellipse 75% 60% at 50% 88%, rgba(34, 42, 72, 0.18) 0%, transparent 68%),
-    linear-gradient(180deg, #03050a 0%, #050811 45%, #04060c 100%);
+    radial-gradient(ellipse 85% 55% at 16% 6%, rgba(168, 112, 54, 0.17) 0%, transparent 62%),
+    radial-gradient(ellipse 72% 52% at 88% 26%, rgba(126, 78, 40, 0.14) 0%, transparent 60%),
+    radial-gradient(ellipse 80% 62% at 48% 92%, rgba(102, 74, 46, 0.15) 0%, transparent 66%),
+    linear-gradient(180deg, #070605 0%, #0b0806 46%, #060504 100%);
   background-attachment: fixed;
   min-height: 100vh;
   overflow-x: hidden;
@@ -52,7 +52,7 @@ body::before {
   inset: 0;
   z-index: 1;
   pointer-events: none;
-  background: radial-gradient(circle at 50% 50%, transparent 52%, rgba(2, 4, 9, 0.56) 100%);
+  background: radial-gradient(circle at 50% 50%, transparent 48%, rgba(6, 4, 3, 0.58) 100%);
 }
 
 main,

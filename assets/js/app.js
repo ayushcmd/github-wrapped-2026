@@ -184,7 +184,7 @@ function renderHeatmap(data) {
       <div class="inspector-stats">
         <div class="inspector-metric">
           <span class="inspector-metric-label">Contributions</span>
-          <span class="inspector-metric-value" style="color: ${day.count > 0 ? '#67d478' : 'var(--text-secondary)'};">${fmtNum(day.count)}</span>
+          <span class="inspector-metric-value" style="color: ${day.count > 0 ? '#e6ac60' : 'var(--text-secondary)'};">${fmtNum(day.count)}</span>
         </div>
         <div class="inspector-metric">
           <span class="inspector-metric-label">Parsed Commits</span>
