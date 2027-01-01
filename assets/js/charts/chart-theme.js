@@ -3,13 +3,14 @@
  */
 
 export const CHART_COLORS = {
-  emerald: '#d89a56',            /* Dune spice amber */
-  emeraldDim: 'rgba(216, 154, 86, 0.25)',
-  blue: '#c8b08a',               /* Warm sandstone */
-  blueDim: 'rgba(200, 176, 138, 0.20)',
-  iris: '#a6825c',
-  amber: '#e2b166',
-  rose: '#c96f5b',               /* Terracotta rust */
+  emerald: '#4cc764',
+  emeraldDim: 'rgba(76, 199, 100, 0.25)',
+  blue: '#58a6ff',
+  blueDim: 'rgba(88, 166, 255, 0.22)',
+  cyan: '#39c5cf',
+  iris: '#9b8ce8',
+  amber: '#e2a856',
+  rose: '#e06c75',
   slate: '#9c8f7e',
   textPrimary: '#f2ece1',
   textSecondary: '#a89d8e',

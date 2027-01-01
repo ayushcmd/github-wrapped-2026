@@ -93,10 +93,10 @@
   font-variant-numeric: tabular-nums;
 }
 
-.kpi-value.accent-emerald { color: #e6ac60; }
-.kpi-value.accent-blue { color: #d6c3a5; }
+.kpi-value.accent-emerald { color: #57cc70; }
+.kpi-value.accent-blue { color: #6cb6ff; }
 .kpi-value.accent-amber { color: #edc076; }
-.kpi-value.accent-rose { color: #d9826d; }
+.kpi-value.accent-rose { color: #e47c85; }
 
 .kpi-sub {
   font-size: var(--text-xs);
@@ -218,16 +218,16 @@
   pointer-events: none;
 }
 
-.heat-cell[data-level="1"] { background: var(--heat-1); border-color: rgba(182, 122, 58, 0.28); }
-.heat-cell[data-level="2"] { background: var(--heat-2); border-color: rgba(208, 146, 72, 0.36); }
-.heat-cell[data-level="3"] { background: var(--heat-3); border-color: rgba(226, 168, 88, 0.48); }
-.heat-cell[data-level="4"] { background: var(--heat-4); border-color: rgba(245, 200, 126, 0.72); }
+.heat-cell[data-level="1"] { background: var(--heat-1); border-color: rgba(63, 185, 80, 0.28); }
+.heat-cell[data-level="2"] { background: var(--heat-2); border-color: rgba(63, 185, 80, 0.38); }
+.heat-cell[data-level="3"] { background: var(--heat-3); border-color: rgba(86, 211, 100, 0.50); }
+.heat-cell[data-level="4"] { background: var(--heat-4); border-color: rgba(126, 231, 135, 0.72); }
 
 .heat-cell:hover,
 .heat-cell.selected {
   transform: scale(1.28);
-  border-color: rgba(255, 240, 214, 0.90);
-  box-shadow: 0 0 12px rgba(216, 154, 86, 0.48);
+  border-color: rgba(255, 255, 255, 0.90);
+  box-shadow: 0 0 12px rgba(63, 185, 80, 0.52);
   z-index: 2;
   position: relative;
 }
@@ -414,8 +414,8 @@ a.repo-name:hover {
   white-space: nowrap;
 }
 
-.loc-add { color: #e2b166; }
-.loc-del { color: #d9826d; }
+.loc-add { color: #57cc70; }
+.loc-del { color: #e47c85; }
 
 .repo-commits {
   font-family: var(--font-mono);
@@ -505,8 +505,8 @@ a.repo-name:hover {
   white-space: nowrap;
 }
 
-.streak-len.active { color: #e6ac60; }
-.streak-len.silent { color: #d9826d; }
+.streak-len.active { color: #57cc70; }
+.streak-len.silent { color: #e47c85; }
 
 /* Roast Cards */
 .roast-card {

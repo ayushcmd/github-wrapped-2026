@@ -92,12 +92,12 @@
   --accent-rose-soft: rgba(201, 111, 91, 0.14);
   --accent-iris: #9c8068;
 
-  /* Heatmap intensity levels (Arrakis spice ramp) */
-  --heat-0: rgba(242, 224, 196, 0.048);
-  --heat-1: rgba(102, 68, 34, 0.78);
-  --heat-2: rgba(148, 97, 45, 0.84);
-  --heat-3: rgba(196, 134, 62, 0.90);
-  --heat-4: rgba(235, 176, 94, 0.98);
+  /* Heatmap intensity levels (crisp GitHub emerald over Dune dark) */
+  --heat-0: rgba(242, 224, 196, 0.052);
+  --heat-1: rgba(24, 86, 44, 0.82);
+  --heat-2: rgba(34, 128, 62, 0.88);
+  --heat-3: rgba(50, 174, 80, 0.92);
+  --heat-4: rgba(82, 218, 110, 0.98);
 
   /* Shadows */
   --shadow-glass: 0 10px 36px rgba(0, 0, 0, 0.42);
