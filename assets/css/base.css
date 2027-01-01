@@ -23,7 +23,7 @@ body {
   font-size: var(--text-base);
   line-height: var(--leading-normal);
   color: var(--text-primary);
-  background-color: #050403;
+  background: transparent;
   min-height: 100vh;
   overflow-x: hidden;
   position: relative;
@@ -33,7 +33,7 @@ body {
 .dune-backdrop {
   position: fixed;
   inset: 0;
-  z-index: -1;
+  z-index: 0;
   overflow: hidden;
   pointer-events: none;
   background: #050403;
@@ -42,40 +42,40 @@ body {
 .dune-backdrop-img {
   position: absolute;
   inset: -4%;
-  background: url("../images/dune-horizon.jpg") center bottom / cover no-repeat;
+  background: url("../images/dune-horizon.jpg") center 76% / cover no-repeat;
   transform: translate3d(0, 0, 0) scale(1.06);
   will-change: transform;
-  opacity: 0.96;
-  filter: contrast(1.04) brightness(0.95);
+  opacity: 1;
+  filter: contrast(1.06) brightness(1.14);
   animation: duneBreath 28s ease-in-out infinite alternate;
 }
 
 .dune-rim-glow {
   position: absolute;
   left: 50%;
-  bottom: -18%;
-  width: 92vw;
-  height: 52vh;
+  bottom: -14%;
+  width: 96vw;
+  height: 58vh;
   transform: translateX(-50%);
   border-radius: 50%;
   background: radial-gradient(
     ellipse 58% 48% at 50% 42%,
-    rgba(228, 168, 92, 0.16) 0%,
-    rgba(164, 102, 46, 0.08) 42%,
+    rgba(232, 174, 96, 0.22) 0%,
+    rgba(168, 106, 48, 0.10) 44%,
     transparent 74%
   );
-  filter: blur(28px);
+  filter: blur(26px);
   animation: rimPulse 14s ease-in-out infinite alternate;
 }
 
 @keyframes duneBreath {
-  0% { filter: contrast(1.04) brightness(0.93); }
-  100% { filter: contrast(1.07) brightness(1.03); }
+  0% { filter: contrast(1.05) brightness(1.08); }
+  100% { filter: contrast(1.09) brightness(1.22); }
 }
 
 @keyframes rimPulse {
-  0% { opacity: 0.55; transform: translateX(-50%) scale(0.98); }
-  100% { opacity: 0.95; transform: translateX(-50%) scale(1.04); }
+  0% { opacity: 0.65; transform: translateX(-50%) scale(0.98); }
+  100% { opacity: 1; transform: translateX(-50%) scale(1.05); }
 }
 
 /* Canvas sits over the Dune backdrop and behind all UI content */
@@ -84,7 +84,7 @@ body {
   inset: 0;
   width: 100%;
   height: 100%;
-  z-index: var(--z-canvas);
+  z-index: 1;
   pointer-events: none;
   display: block;
 }
@@ -94,9 +94,9 @@ body::before {
   content: "";
   position: fixed;
   inset: 0;
-  z-index: 1;
+  z-index: 2;
   pointer-events: none;
-  background: radial-gradient(circle at 50% 58%, transparent 42%, rgba(4, 3, 2, 0.52) 100%);
+  background: radial-gradient(circle at 50% 66%, transparent 48%, rgba(4, 3, 2, 0.42) 100%);
 }
 
 main,
