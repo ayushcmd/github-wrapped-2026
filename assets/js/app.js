@@ -491,23 +491,62 @@ function initNavigationAndReveal() {
     reveals.forEach((el) => el.classList.add('in-view'));
   }
 
-  // ScrollSpy active nav highlight
+  // Deterministic ScrollSpy active nav highlight (works on fast scroll, tall sections, and anchor jumps)
   const sections = [...document.querySelectorAll('main section[id].chapter')];
   const navLinks = [...document.querySelectorAll('.side-nav .nav-link, .mobile-nav-link')];
-  if (sections.length && 'IntersectionObserver' in window) {
-    const spyObs = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            const id = entry.target.id;
-            navLinks.forEach((l) => l.classList.toggle('active', l.getAttribute('href') === `#${id}`));
-          }
-        }
-      },
-      { rootMargin: '-30% 0px -55% 0px' }
-    );
-    sections.forEach((s) => spyObs.observe(s));
+
+  function setActiveNav(id) {
+    navLinks.forEach((link) => {
+      link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+    });
   }
+
+  function updateScrollSpy() {
+    if (!sections.length) return;
+    const scrollY = window.scrollY;
+    const viewHeight = window.innerHeight;
+    const docHeight = document.documentElement.scrollHeight;
+
+    // Guarantee last chapter activates at the very bottom
+    if (scrollY + viewHeight >= docHeight - 24) {
+      setActiveNav(sections[sections.length - 1].id);
+      return;
+    }
+
+    const marker = scrollY + viewHeight * 0.34;
+    let activeId = sections[0].id;
+    for (const sec of sections) {
+      const top = sec.getBoundingClientRect().top + scrollY;
+      if (marker >= top) {
+        activeId = sec.id;
+      } else {
+        break;
+      }
+    }
+    setActiveNav(activeId);
+  }
+
+  let spyRaf = null;
+  function scheduleSpy() {
+    if (spyRaf) return;
+    spyRaf = requestAnimationFrame(() => {
+      updateScrollSpy();
+      spyRaf = null;
+    });
+  }
+
+  // Immediately highlight clicked nav links too
+  navLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+      const href = link.getAttribute('href') || '';
+      if (href.startsWith('#')) setActiveNav(href.slice(1));
+    });
+  });
+
+  window.addEventListener('scroll', scheduleSpy, { passive: true });
+  window.addEventListener('resize', scheduleSpy, { passive: true });
+  window.addEventListener('hashchange', updateScrollSpy, { passive: true });
+  updateScrollSpy();
 }
 
 async function boot() {
