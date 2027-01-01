@@ -41,20 +41,20 @@ body {
 
 .dune-backdrop-img {
   position: absolute;
-  inset: -4%;
-  background: url("../images/dune-horizon.jpg") center 76% / cover no-repeat;
-  transform: translate3d(0, 0, 0) scale(1.06);
+  inset: -6%;
+  background: url("../images/dune-horizon.jpg") 62% 70% / cover no-repeat;
+  transform: translate3d(0, 0, 0) scale(1.10);
   will-change: transform, opacity;
-  opacity: 0.94;
+  opacity: 0.96;
   animation: duneBreath 24s ease-in-out infinite alternate;
 }
 
 .dune-rim-glow {
   position: absolute;
-  left: 50%;
-  bottom: -14%;
+  left: 62%;
+  bottom: -16%;
   width: 96vw;
-  height: 58vh;
+  height: 62vh;
   transform: translate3d(-50%, 0, 0);
   will-change: opacity, transform;
   border-radius: 50%;

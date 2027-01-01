@@ -493,7 +493,7 @@ function initNavigationAndReveal() {
 
   // ScrollSpy active nav highlight
   const sections = [...document.querySelectorAll('main section[id].chapter')];
-  const navLinks = [...document.querySelectorAll('.site-nav .nav-link, .mobile-nav-link')];
+  const navLinks = [...document.querySelectorAll('.side-nav .nav-link, .mobile-nav-link')];
   if (sections.length && 'IntersectionObserver' in window) {
     const spyObs = new IntersectionObserver(
       (entries) => {

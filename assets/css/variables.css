@@ -4,9 +4,9 @@
  */
 
 :root {
-  /* System font stacks + minimal Dune display font for Hero & Chapter headings */
-  --font-display: "Syncopate", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
+  /* Dune-inspired geometric display font (Jura) + clean body font (DM Sans) */
+  --font-display: "Jura", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
 
   /* Disciplined type scale */
@@ -47,7 +47,8 @@
   --space-20: 5rem;
 
   /* Layout */
-  --container-max: 1320px;
+  --container-max: 1240px;
+  --sidebar-w: 158px;
   --nav-height: 58px;
 
   /* Radii */

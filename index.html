@@ -7,10 +7,10 @@
   <meta name="description" content="A 2026 year-in-review for ayushcmd: 365-day contribution matrix, streaks, silent days, lines of code, commit rhythms, and honest friend-mode roasts.">
   <meta name="theme-color" content="#070605">
 
-  <!-- Minimal Dune-inspired Display Font (strictly for Hero & Chapter headings) -->
+  <!-- Dune-inspired geometric display font (Jura) + clean body font (DM Sans) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Jura:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Design System Stylesheets -->
   <link rel="stylesheet" href="assets/css/variables.css">
@@ -19,7 +19,7 @@
   <link rel="stylesheet" href="assets/css/components.css">
   <link rel="stylesheet" href="assets/css/sections.css">
 
-  <!-- Core Visualization & Icon Libraries (same pinned versions as octoverse-2026) -->
+  <!-- Core Visualization & Icon Libraries -->
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/lucide@0.344.0/dist/umd/lucide.min.js"></script>
 
@@ -38,424 +38,470 @@
   <!-- Live Drifting Spice & Dust Particle Canvas -->
   <canvas id="galaxy-canvas" aria-hidden="true"></canvas>
 
-  <!-- Sticky Transparent Glass Header -->
-  <header class="site-header" role="banner">
-    <div class="container header-inner">
-      <a href="#top" class="header-brand" aria-label="ayushcmd GitHub Wrapped 2026 Home">
+  <!-- Desktop Left Architectural Sidebar -->
+  <aside class="side-rail" aria-label="Chapter navigation">
+    <a href="#top" class="side-brand" aria-label="ayushcmd GitHub Wrapped 2026 Home">
+      <span class="side-logo-glow">
         <svg class="brand-mark" viewBox="0 0 98 96" aria-hidden="true">
           <path fill-rule="evenodd" clip-rule="evenodd" d="M48.854 0C21.839 0 0 22 0 49.217c0 21.756 13.993 40.172 33.405 46.69 2.427.49 3.316-1.059 3.316-2.362 0-1.141-.08-5.052-.08-9.127-13.59 2.934-16.42-5.867-16.42-5.867-2.184-5.704-5.42-7.17-5.42-7.17-4.448-3.015.324-3.015.324-3.015 4.934.326 7.523 5.052 7.523 5.052 4.367 7.496 11.404 5.378 14.235 4.074.404-3.178 1.699-5.378 3.074-6.6-10.839-1.141-22.243-5.378-22.243-24.283 0-5.378 1.94-9.778 5.014-13.2-.485-1.222-2.184-6.275.486-13.038 0 0 4.125-1.304 13.426 5.052a46.97 46.97 0 0 1 12.214-1.63c4.125 0 8.33.571 12.213 1.63 9.302-6.356 13.427-5.052 13.427-5.052 2.67 6.763.97 11.816.485 13.038 3.155 3.422 5.015 7.822 5.015 13.2 0 18.905-11.404 23.06-22.324 24.283 1.78 1.548 3.316 4.481 3.316 9.126 0 6.6-.08 11.897-.08 13.526 0 1.304.89 2.853 3.316 2.364 19.412-6.52 33.405-24.935 33.405-46.691C97.707 22 75.788 0 48.854 0z" fill="currentColor"/>
         </svg>
-        <span>ayushcmd</span>
-        <span class="brand-year">WRAPPED 2026</span>
+      </span>
+      <span class="side-brand-text">AYUSHCMD</span>
+    </a>
+
+    <nav class="side-nav" aria-label="Chapters">
+      <a href="#overview" class="side-link nav-link active">
+        <span class="side-num">01</span>
+        <span class="side-label">OVERVIEW</span>
       </a>
+      <a href="#calendar" class="side-link nav-link">
+        <span class="side-num">02</span>
+        <span class="side-label">365 DAYS</span>
+      </a>
+      <a href="#streaks" class="side-link nav-link">
+        <span class="side-num">03</span>
+        <span class="side-label">STREAKS</span>
+      </a>
+      <a href="#rhythm" class="side-link nav-link">
+        <span class="side-num">04</span>
+        <span class="side-label">RHYTHM</span>
+      </a>
+      <a href="#code" class="side-link nav-link">
+        <span class="side-num">05</span>
+        <span class="side-label">CODE &amp; REPOS</span>
+      </a>
+      <a href="#roast" class="side-link nav-link">
+        <span class="side-num">06</span>
+        <span class="side-label">ROAST</span>
+      </a>
+    </nav>
 
-      <nav class="site-nav" aria-label="Chapters">
-        <a href="#overview" class="nav-link active">Overview</a>
-        <a href="#calendar" class="nav-link">365 Days</a>
-        <a href="#streaks" class="nav-link">Streaks</a>
-        <a href="#rhythm" class="nav-link">Rhythm</a>
-        <a href="#code" class="nav-link">Code &amp; Repos</a>
-        <a href="#roast" class="nav-link">Roast</a>
-      </nav>
+    <div class="side-foot mono">2026</div>
+  </aside>
 
-      <div class="header-actions">
-        <a href="https://github.com/ayushcmd" target="_blank" rel="noopener noreferrer" class="header-pill" aria-label="Open GitHub profile">
-          <i data-lucide="arrow-up-right" style="width: 13px; height: 13px;"></i>
-          <span>github.com/ayushcmd</span>
-        </a>
-        <button type="button" class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
-          <i data-lucide="menu" style="width: 18px; height: 18px;"></i>
-        </button>
-      </div>
-    </div>
+  <!-- Mobile Top Header (shown below 960px) -->
+  <header class="mobile-topbar" role="banner">
+    <a href="#top" class="header-brand">
+      <svg class="brand-mark" viewBox="0 0 98 96" aria-hidden="true">
+        <path fill-rule="evenodd" clip-rule="evenodd" d="M48.854 0C21.839 0 0 22 0 49.217c0 21.756 13.993 40.172 33.405 46.69 2.427.49 3.316-1.059 3.316-2.362 0-1.141-.08-5.052-.08-9.127-13.59 2.934-16.42-5.867-16.42-5.867-2.184-5.704-5.42-7.17-5.42-7.17-4.448-3.015.324-3.015.324-3.015 4.934.326 7.523 5.052 7.523 5.052 4.367 7.496 11.404 5.378 14.235 4.074.404-3.178 1.699-5.378 3.074-6.6-10.839-1.141-22.243-5.378-22.243-24.283 0-5.378 1.94-9.778 5.014-13.2-.485-1.222-2.184-6.275.486-13.038 0 0 4.125-1.304 13.426 5.052a46.97 46.97 0 0 1 12.214-1.63c4.125 0 8.33.571 12.213 1.63 9.302-6.356 13.427-5.052 13.427-5.052 2.67 6.763.97 11.816.485 13.038 3.155 3.422 5.015 7.822 5.015 13.2 0 18.905-11.404 23.06-22.324 24.283 1.78 1.548 3.316 4.481 3.316 9.126 0 6.6-.08 11.897-.08 13.526 0 1.304.89 2.853 3.316 2.364 19.412-6.52 33.405-24.935 33.405-46.691C97.707 22 75.788 0 48.854 0z" fill="currentColor"/>
+      </svg>
+      <span class="side-brand-text">AYUSHCMD</span>
+    </a>
+    <button type="button" class="mobile-nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <i data-lucide="menu" style="width: 18px; height: 18px;"></i>
+    </button>
   </header>
 
   <!-- Mobile Navigation Drawer -->
   <div class="mobile-nav-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
     <nav class="mobile-nav-list">
-      <a href="#overview" class="mobile-nav-link active">Overview</a>
-      <a href="#calendar" class="mobile-nav-link">365-Day Matrix</a>
-      <a href="#streaks" class="mobile-nav-link">Streaks &amp; Silence</a>
-      <a href="#rhythm" class="mobile-nav-link">Coding Rhythm</a>
-      <a href="#code" class="mobile-nav-link">Code &amp; Repositories</a>
-      <a href="#roast" class="mobile-nav-link">The Roast</a>
+      <a href="#overview" class="mobile-nav-link active">01 — Overview</a>
+      <a href="#calendar" class="mobile-nav-link">02 — 365 Days</a>
+      <a href="#streaks" class="mobile-nav-link">03 — Streaks</a>
+      <a href="#rhythm" class="mobile-nav-link">04 — Rhythm</a>
+      <a href="#code" class="mobile-nav-link">05 — Code &amp; Repos</a>
+      <a href="#roast" class="mobile-nav-link">06 — Roast</a>
     </nav>
   </div>
 
-  <main id="main-content">
-    <!-- Hero -->
-    <section id="top" class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-eyebrow">
-            <span class="eyebrow-dot"></span>
-            <span id="hero-eyebrow-text">Annual Activity Archive / 2026</span>
-          </div>
-          <h1 class="hero-title">
-            GitHub Wrapped 2026<br>
-            <span class="hero-title-muted">Every commit, streak, and silent day.</span>
-          </h1>
-          <p class="hero-lead" id="hero-lead">
-            Loading 2026 contribution history for ayushcmd, including aggregated private activity with private repository identities anonymized.
-          </p>
-          <div class="hero-actions">
-            <a href="#calendar" class="btn-primary">
-              <span>Explore 365 days</span>
-              <i data-lucide="arrow-down-right" style="width: 15px; height: 15px;"></i>
-            </a>
-            <a href="#roast" class="btn-ghost">
-              <span>Jump to the roast</span>
-            </a>
-          </div>
-        </div>
-
-        <aside class="glass-card profile-card" aria-label="Profile summary">
-          <div class="profile-top">
-            <img id="profile-avatar" class="profile-avatar" alt="ayushcmd avatar">
-            <div>
-              <div id="profile-name" class="profile-name">ayushcmd</div>
-              <div id="profile-handle" class="profile-handle">@ayushcmd</div>
-            </div>
-          </div>
-
-          <div class="archetype-block">
-            <div id="archetype-tag" class="archetype-tag">COMPUTING</div>
-            <div id="archetype-title" class="archetype-title">Loading archetype</div>
-            <p id="archetype-desc" class="archetype-desc">Analyzing daily cadence, late-night commits, and churn ratio.</p>
-          </div>
-
-          <div class="profile-stats">
-            <div>
-              <div id="stat-followers" class="profile-stat-num">--</div>
-              <div class="profile-stat-lbl">Followers</div>
-            </div>
-            <div>
-              <div id="stat-repos-active" class="profile-stat-num">--</div>
-              <div class="profile-stat-lbl">Active Repos</div>
-            </div>
-            <div>
-              <div id="stat-private-share" class="profile-stat-num">--</div>
-              <div class="profile-stat-lbl">Private Share</div>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Chapter 01: Overview -->
-    <section id="overview" class="chapter reveal">
-      <div class="container">
-        <div class="chapter-header">
-          <div>
-            <div class="chapter-index">01 / Overview</div>
-            <h2 class="chapter-title">The 2026 Ledger</h2>
-            <p class="chapter-desc">High-level totals combining public and private contributions across January 1 to December 31, 2026.</p>
-          </div>
-          <span id="meta-updated" class="panel-tag">Snapshot 2026</span>
-        </div>
-
-        <div id="kpi-grid" class="grid-kpi"></div>
-      </div>
-    </section>
-
-    <!-- Chapter 02: 365-Day Matrix -->
-    <section id="calendar" class="chapter reveal">
-      <div class="container">
-        <div class="chapter-header">
-          <div>
-            <div class="chapter-index">02 / 365-Day Matrix</div>
-            <h2 class="chapter-title">Every Day on Record</h2>
-            <p class="chapter-desc">Hover or click any square to inspect exact daily contributions, parsed commits, and lines changed.</p>
-          </div>
-          <div class="filter-group" role="group" aria-label="Filter calendar days">
-            <button type="button" class="filter-btn active" data-cal-filter="all">All 365</button>
-            <button type="button" class="filter-btn" data-cal-filter="active">Active only</button>
-            <button type="button" class="filter-btn" data-cal-filter="silent">Silent only</button>
-            <button type="button" class="filter-btn" data-cal-filter="heavy">Heavy days</button>
-          </div>
-        </div>
-
-        <div class="glass-card card-pad-lg">
-          <div class="heatmap-wrap">
-            <div id="heatmap-months" class="heatmap-months"></div>
-            <div class="heatmap-body">
-              <div class="heatmap-weekdays" aria-hidden="true">
-                <span>Sun</span>
-                <span>Mon</span>
-                <span>Tue</span>
-                <span>Wed</span>
-                <span>Thu</span>
-                <span>Fri</span>
-                <span>Sat</span>
-              </div>
-              <div id="heatmap-grid" class="heatmap-grid" role="grid" aria-label="2026 daily contribution heatmap"></div>
-            </div>
-          </div>
-
-          <div class="heatmap-footer">
-            <div id="heatmap-summary" class="panel-subtitle mono">-- active days / -- silent days</div>
-            <div class="heatmap-legend" aria-hidden="true">
-              <span>Silent</span>
-              <span class="legend-cell" style="background: var(--heat-0); border: 1px solid rgba(255,255,255,0.06);"></span>
-              <span class="legend-cell" style="background: var(--heat-1);"></span>
-              <span class="legend-cell" style="background: var(--heat-2);"></span>
-              <span class="legend-cell" style="background: var(--heat-3);"></span>
-              <span class="legend-cell" style="background: var(--heat-4);"></span>
-              <span>Peak</span>
-            </div>
-          </div>
-
-          <div id="day-inspector" class="day-inspector" aria-live="polite"></div>
-        </div>
-
-        <div class="grid-7-5 mt-5">
-          <div class="glass-card card-pad">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Monthly Momentum</div>
-                <div class="panel-subtitle">Total contributions per month vs. active days logged</div>
-              </div>
-              <span class="panel-tag">Jan - Dec 2026</span>
-            </div>
-            <div id="chart-monthly" class="chart-box"></div>
-          </div>
-
-          <div class="glass-card card-pad">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Cumulative Curve</div>
-                <div class="panel-subtitle">Running contribution total through the year</div>
-              </div>
-              <span class="panel-tag">YTD Total</span>
-            </div>
-            <div id="chart-cumulative" class="chart-box"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Chapter 03: Streaks & Silence -->
-    <section id="streaks" class="chapter reveal">
-      <div class="container">
-        <div class="chapter-header">
-          <div>
-            <div class="chapter-index">03 / Streaks &amp; Silence</div>
-            <h2 class="chapter-title">Runs, Peaks, and Radio Silence</h2>
-            <p class="chapter-desc">The longest unbroken shipping streaks, the biggest single-day spike, and the longest stretches away from GitHub.</p>
-          </div>
-        </div>
-
-        <div id="highlight-strip" class="highlight-grid"></div>
-
-        <div class="grid-2 mt-5">
-          <div class="glass-card card-pad">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Longest Active Streaks</div>
-                <div class="panel-subtitle">Consecutive calendar days with at least one contribution</div>
-              </div>
-              <i data-lucide="flame" style="width: 16px; height: 16px; color: var(--accent-emerald);"></i>
-            </div>
-            <div id="active-streaks-list" class="streak-list"></div>
-          </div>
-
-          <div class="glass-card card-pad">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Longest Silent Gaps</div>
-                <div class="panel-subtitle">Consecutive days with zero recorded contributions</div>
-              </div>
-              <i data-lucide="moon" style="width: 16px; height: 16px; color: var(--accent-rose);"></i>
-            </div>
-            <div id="silent-gaps-list" class="streak-list"></div>
-          </div>
-        </div>
-
-        <div class="glass-card card-pad mt-5">
-          <div class="panel-head">
-            <div>
-              <div class="panel-title">Top 5 Highest Output Days</div>
-              <div class="panel-subtitle">Single-day contribution spikes in 2026</div>
-            </div>
-            <span class="panel-tag">Click heatmap for details</span>
-          </div>
-          <div id="top-days-list" class="streak-list"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Chapter 04: Coding Rhythm -->
-    <section id="rhythm" class="chapter reveal">
-      <div class="container">
-        <div class="chapter-header">
-          <div>
-            <div class="chapter-index">04 / Coding Rhythm</div>
-            <h2 class="chapter-title">When the Commits Actually Land</h2>
-            <p class="chapter-desc" id="rhythm-desc">Parsed commit timestamps mapped to IST (UTC+05:30) across days of the week and hours of the day.</p>
-          </div>
-          <span id="late-night-pill" class="panel-tag">Night share --%</span>
-        </div>
-
-        <div class="grid-7-5">
-          <div class="glass-card card-pad">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">24-Hour Coding Clock</div>
-                <div class="panel-subtitle">Non-merge commits grouped by local hour</div>
-              </div>
-              <span class="panel-tag">IST</span>
-            </div>
-            <div id="chart-hourly" class="chart-box"></div>
-          </div>
-
-          <div class="glass-card card-pad">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Day of Week Output</div>
-                <div class="panel-subtitle">Total contributions across weekdays vs. weekends</div>
-              </div>
-              <span id="weekend-share-pill" class="panel-tag">Weekend --%</span>
-            </div>
-            <div id="chart-weekdays" class="chart-box"></div>
-          </div>
-        </div>
-
-        <div class="glass-card card-pad mt-5">
-          <div class="panel-head">
-            <div>
-              <div class="panel-title">Weekday × Hour Punchcard</div>
-              <div class="panel-subtitle">Commit concentration matrix across all 168 hours of the week</div>
-            </div>
-            <span class="panel-tag">Local time density</span>
-          </div>
-          <div id="chart-punchcard" class="chart-box-tall"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Chapter 05: Code & Repositories -->
-    <section id="code" class="chapter reveal">
-      <div class="container">
-        <div class="chapter-header">
-          <div>
-            <div class="chapter-index">05 / Code &amp; Repositories</div>
-            <h2 class="chapter-title">Lines of Code, Languages &amp; Habits</h2>
-            <p class="chapter-desc">Exact additions and deletions from parsed default-branch commits in 2026. Private repository names are anonymized.</p>
-          </div>
-        </div>
-
-        <div class="grid-2">
-          <div class="glass-card card-pad">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Quarterly Lines Added vs. Deleted</div>
-                <div class="panel-subtitle">Gross additions above zero, deletions below zero</div>
-              </div>
-              <span id="loc-ratio-pill" class="panel-tag">Churn ratio --</span>
-            </div>
-            <div id="chart-loc" class="chart-box"></div>
-          </div>
-
-          <div class="glass-card card-pad">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Commit Size Distribution</div>
-                <div class="panel-subtitle">Lines changed per non-merge commit</div>
-              </div>
-              <span id="loc-avg-pill" class="panel-tag">Avg -- lines</span>
-            </div>
-            <div id="chart-sizes" class="chart-box"></div>
-          </div>
-        </div>
-
-        <div class="grid-8-4 mt-5">
-          <div class="glass-card card-pad">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Most Active Repositories (2026)</div>
-                <div class="panel-subtitle">Ranked by commits and GraphQL contribution count</div>
-              </div>
-              <div class="filter-group" role="group" aria-label="Filter repositories">
-                <button type="button" class="filter-btn active" data-repo-filter="all">All</button>
-                <button type="button" class="filter-btn" data-repo-filter="public">Public</button>
-                <button type="button" class="filter-btn" data-repo-filter="private">Private</button>
-              </div>
-            </div>
-            <div id="repo-list" class="repo-list"></div>
-          </div>
-
-          <div class="glass-card card-pad">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Languages Touched</div>
-                <div class="panel-subtitle">Weighted by byte share across active 2026 repos</div>
-              </div>
-            </div>
-            <div id="lang-strip" class="lang-strip"></div>
-            <div id="lang-list" class="lang-list"></div>
-          </div>
-        </div>
-
-        <div class="grid-2 mt-5">
-          <div class="glass-card card-pad">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Commit Vocabulary</div>
-                <div class="panel-subtitle">Most frequent non-trivial words in public commit headlines</div>
-              </div>
-              <span id="msg-len-pill" class="panel-tag">Avg -- chars</span>
-            </div>
-            <div id="word-cloud" class="pill-cloud"></div>
-          </div>
-
-          <div class="glass-card card-pad">
-            <div class="panel-head">
-              <div>
-                <div class="panel-title">Shortest &amp; Most Repeated (Public)</div>
-                <div class="panel-subtitle">Public commit headlines only; private messages are never published</div>
-              </div>
-            </div>
-            <div id="headline-habits" class="streak-list"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Chapter 06: The Roast -->
-    <section id="roast" class="chapter reveal">
-      <div class="container">
-        <div class="chapter-header">
-          <div>
-            <div class="chapter-index">06 / The Roast</div>
-            <h2 class="chapter-title">Friendly Bro Verdict</h2>
-            <p class="chapter-desc">Generated strictly from your actual 2026 numbers. No sugarcoating, no emojis, just friendly honesty.</p>
-          </div>
-          <span class="panel-tag">Data-backed</span>
-        </div>
-
-        <div class="glass-card roast-banner">
-          <div class="roast-banner-label">Headline Verdict</div>
-          <div id="roast-headline" class="roast-banner-text">Computing verdict from 2026 activity...</div>
-        </div>
-
-        <div id="roast-grid" class="grid-3 mt-5"></div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-meta">
-        <div><strong style="color: var(--text-secondary);">Methodology &amp; Privacy:</strong> Totals include public and restricted (private) GitHub contributions for 2026. Private repository names, URLs, descriptions, and commit messages are anonymized or excluded from the published dataset.</div>
-        <div id="footer-generated" class="mono">Source: GitHub GraphQL API via gh CLI</div>
-      </div>
-      <div class="footer-links">
-        <a href="#top">Back to top</a>
-        <a href="data/wrapped-2026.json" target="_blank" rel="noopener noreferrer">wrapped-2026.json</a>
-        <a href="https://github.com/ayushcmd/github-wrapped-2026" target="_blank" rel="noopener noreferrer">Source Repo</a>
+  <!-- Main Workspace Area (offset for left rail on desktop) -->
+  <div class="app-shell">
+    <!-- Minimal Top Utility Bar (Desktop) -->
+    <div class="top-utility">
+      <div class="container top-utility-inner">
+        <span class="utility-item">WRAPPED 2026</span>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <a href="https://github.com/ayushcmd" target="_blank" rel="noopener noreferrer" class="utility-link">
+          <span>PROFILE</span>
+          <i data-lucide="arrow-up-right" style="width: 13px; height: 13px;"></i>
+        </a>
       </div>
     </div>
-  </footer>
+
+    <main id="main-content">
+      <!-- Hero: Open Cinematic Dune Composition -->
+      <section id="top" class="hero">
+        <div class="container hero-stage">
+          <!-- Lower-Left Monumental Title Block -->
+          <div class="hero-left">
+            <div class="hero-eyebrow">
+              <span class="eyebrow-dot"></span>
+              <span id="hero-eyebrow-text">ANNUAL ACTIVITY ARCHIVE / 2026 / IST (UTC+05:30)</span>
+            </div>
+
+            <h1 class="hero-title">
+              <span>GITHUB</span>
+              <span>WRAPPED</span>
+              <span class="hero-year">2026</span>
+            </h1>
+
+            <p class="hero-tagline">Every commit, streak, and silent day.</p>
+            <p class="hero-lead" id="hero-lead">
+              Loading 2026 contribution history for ayushcmd, including aggregated private activity with private repository identities anonymized.
+            </p>
+          </div>
+
+          <!-- Right Column: Floating Profile (top) + Open Metrics & Chamfered Buttons (bottom) -->
+          <div class="hero-right">
+            <div class="hero-profile" aria-label="Profile summary">
+              <div class="avatar-ring">
+                <img id="profile-avatar" class="profile-avatar" alt="ayushcmd avatar">
+              </div>
+              <div class="hero-profile-copy">
+                <div id="profile-name" class="profile-name">ayushcmd</div>
+                <div id="profile-handle" class="profile-handle">@ayushcmd</div>
+                <div class="archetype-pill" id="archetype-tag">COMPUTING</div>
+                <div id="archetype-title" class="archetype-title">LOADING</div>
+                <p id="archetype-desc" class="archetype-desc">Analyzing daily cadence, late-night commits, and churn ratio.</p>
+              </div>
+            </div>
+
+            <div class="hero-right-bottom">
+              <div class="hero-metrics">
+                <div class="hero-metric">
+                  <div id="stat-followers" class="hero-metric-num">--</div>
+                  <div class="hero-metric-lbl">FOLLOWERS</div>
+                </div>
+                <div class="hero-metric">
+                  <div id="stat-repos-active" class="hero-metric-num">--</div>
+                  <div class="hero-metric-lbl">ACTIVE REPOS</div>
+                </div>
+                <div class="hero-metric">
+                  <div id="stat-private-share" class="hero-metric-num">--</div>
+                  <div class="hero-metric-lbl">PRIVATE SHARE</div>
+                </div>
+              </div>
+
+              <div class="hero-cta-stack">
+                <a href="#calendar" class="btn-dune-primary">
+                  <span>EXPLORE 365 DAYS</span>
+                  <i data-lucide="arrow-down-right" style="width: 15px; height: 15px;"></i>
+                </a>
+                <a href="#roast" class="btn-dune-secondary">
+                  <span>JUMP TO THE ROAST</span>
+                  <i data-lucide="arrow-up-right" style="width: 14px; height: 14px;"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 01: Overview -->
+      <section id="overview" class="chapter reveal">
+        <div class="container">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-index">01 / OVERVIEW</div>
+              <h2 class="chapter-title">The 2026 Ledger</h2>
+              <p class="chapter-desc">High-level totals combining public and private contributions across January 1 to December 31, 2026.</p>
+            </div>
+            <span id="meta-updated" class="panel-tag">Snapshot 2026</span>
+          </div>
+
+          <div id="kpi-grid" class="grid-kpi"></div>
+        </div>
+      </section>
+
+      <!-- Chapter 02: 365-Day Matrix -->
+      <section id="calendar" class="chapter reveal">
+        <div class="container">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-index">02 / 365-DAY MATRIX</div>
+              <h2 class="chapter-title">Every Day on Record</h2>
+              <p class="chapter-desc">Hover or click any square to inspect exact daily contributions, parsed commits, and lines changed.</p>
+            </div>
+            <div class="filter-group" role="group" aria-label="Filter calendar days">
+              <button type="button" class="filter-btn active" data-cal-filter="all">All 365</button>
+              <button type="button" class="filter-btn" data-cal-filter="active">Active only</button>
+              <button type="button" class="filter-btn" data-cal-filter="silent">Silent only</button>
+              <button type="button" class="filter-btn" data-cal-filter="heavy">Heavy days</button>
+            </div>
+          </div>
+
+          <div class="glass-card card-pad-lg">
+            <div class="heatmap-wrap">
+              <div id="heatmap-months" class="heatmap-months"></div>
+              <div class="heatmap-body">
+                <div class="heatmap-weekdays" aria-hidden="true">
+                  <span>Sun</span>
+                  <span>Mon</span>
+                  <span>Tue</span>
+                  <span>Wed</span>
+                  <span>Thu</span>
+                  <span>Fri</span>
+                  <span>Sat</span>
+                </div>
+                <div id="heatmap-grid" class="heatmap-grid" role="grid" aria-label="2026 daily contribution heatmap"></div>
+              </div>
+            </div>
+
+            <div class="heatmap-footer">
+              <div id="heatmap-summary" class="panel-subtitle mono">-- active days / -- silent days</div>
+              <div class="heatmap-legend" aria-hidden="true">
+                <span>Silent</span>
+                <span class="legend-cell" style="background: var(--heat-0); border: 1px solid rgba(242,224,196,0.08);"></span>
+                <span class="legend-cell" style="background: var(--heat-1);"></span>
+                <span class="legend-cell" style="background: var(--heat-2);"></span>
+                <span class="legend-cell" style="background: var(--heat-3);"></span>
+                <span class="legend-cell" style="background: var(--heat-4);"></span>
+                <span>Peak</span>
+              </div>
+            </div>
+
+            <div id="day-inspector" class="day-inspector" aria-live="polite"></div>
+          </div>
+
+          <div class="grid-7-5 mt-5">
+            <div class="glass-card card-pad">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Monthly Momentum</div>
+                  <div class="panel-subtitle">Total contributions per month vs. active days logged</div>
+                </div>
+                <span class="panel-tag">Jan - Dec 2026</span>
+              </div>
+              <div id="chart-monthly" class="chart-box"></div>
+            </div>
+
+            <div class="glass-card card-pad">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Cumulative Curve</div>
+                  <div class="panel-subtitle">Running contribution total through the year</div>
+                </div>
+                <span class="panel-tag">YTD Total</span>
+              </div>
+              <div id="chart-cumulative" class="chart-box"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 03: Streaks & Silence -->
+      <section id="streaks" class="chapter reveal">
+        <div class="container">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-index">03 / STREAKS &amp; SILENCE</div>
+              <h2 class="chapter-title">Runs, Peaks &amp; Silence</h2>
+              <p class="chapter-desc">The longest unbroken shipping streaks, the biggest single-day spike, and the longest stretches away from GitHub.</p>
+            </div>
+          </div>
+
+          <div id="highlight-strip" class="highlight-grid"></div>
+
+          <div class="grid-2 mt-5">
+            <div class="glass-card card-pad">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Longest Active Streaks</div>
+                  <div class="panel-subtitle">Consecutive calendar days with at least one contribution</div>
+                </div>
+                <i data-lucide="flame" style="width: 16px; height: 16px; color: #57cc70;"></i>
+              </div>
+              <div id="active-streaks-list" class="streak-list"></div>
+            </div>
+
+            <div class="glass-card card-pad">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Longest Silent Gaps</div>
+                  <div class="panel-subtitle">Consecutive days with zero recorded contributions</div>
+                </div>
+                <i data-lucide="moon" style="width: 16px; height: 16px; color: #e47c85;"></i>
+              </div>
+              <div id="silent-gaps-list" class="streak-list"></div>
+            </div>
+          </div>
+
+          <div class="glass-card card-pad mt-5">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">Top 5 Highest Output Days</div>
+                <div class="panel-subtitle">Single-day contribution spikes in 2026</div>
+              </div>
+              <span class="panel-tag">Click heatmap for details</span>
+            </div>
+            <div id="top-days-list" class="streak-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 04: Coding Rhythm -->
+      <section id="rhythm" class="chapter reveal">
+        <div class="container">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-index">04 / CODING RHYTHM</div>
+              <h2 class="chapter-title">When Commits Land</h2>
+              <p class="chapter-desc" id="rhythm-desc">Parsed commit timestamps mapped to IST (UTC+05:30) across days of the week and hours of the day.</p>
+            </div>
+            <span id="late-night-pill" class="panel-tag">Night share --%</span>
+          </div>
+
+          <div class="grid-7-5">
+            <div class="glass-card card-pad">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">24-Hour Coding Clock</div>
+                  <div class="panel-subtitle">Non-merge commits grouped by local hour</div>
+                </div>
+                <span class="panel-tag">IST</span>
+              </div>
+              <div id="chart-hourly" class="chart-box"></div>
+            </div>
+
+            <div class="glass-card card-pad">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Day of Week Output</div>
+                  <div class="panel-subtitle">Total contributions across weekdays vs. weekends</div>
+                </div>
+                <span id="weekend-share-pill" class="panel-tag">Weekend --%</span>
+              </div>
+              <div id="chart-weekdays" class="chart-box"></div>
+            </div>
+          </div>
+
+          <div class="glass-card card-pad mt-5">
+            <div class="panel-head">
+              <div>
+                <div class="panel-title">Weekday x Hour Punchcard</div>
+                <div class="panel-subtitle">Commit concentration matrix across all 168 hours of the week</div>
+              </div>
+              <span class="panel-tag">Local time density</span>
+            </div>
+            <div id="chart-punchcard" class="chart-box-tall"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 05: Code & Repositories -->
+      <section id="code" class="chapter reveal">
+        <div class="container">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-index">05 / CODE &amp; REPOS</div>
+              <h2 class="chapter-title">Code, Languages &amp; Habits</h2>
+              <p class="chapter-desc">Exact additions and deletions from parsed default-branch commits in 2026. Private repository names are anonymized.</p>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="glass-card card-pad">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Quarterly Lines Added vs. Deleted</div>
+                  <div class="panel-subtitle">Gross additions above zero, deletions below zero</div>
+                </div>
+                <span id="loc-ratio-pill" class="panel-tag">Churn ratio --</span>
+              </div>
+              <div id="chart-loc" class="chart-box"></div>
+            </div>
+
+            <div class="glass-card card-pad">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Commit Size Distribution</div>
+                  <div class="panel-subtitle">Lines changed per non-merge commit</div>
+                </div>
+                <span id="loc-avg-pill" class="panel-tag">Avg -- lines</span>
+              </div>
+              <div id="chart-sizes" class="chart-box"></div>
+            </div>
+          </div>
+
+          <div class="grid-8-4 mt-5">
+            <div class="glass-card card-pad">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Most Active Repositories (2026)</div>
+                  <div class="panel-subtitle">Ranked by commits and GraphQL contribution count</div>
+                </div>
+                <div class="filter-group" role="group" aria-label="Filter repositories">
+                  <button type="button" class="filter-btn active" data-repo-filter="all">All</button>
+                  <button type="button" class="filter-btn" data-repo-filter="public">Public</button>
+                  <button type="button" class="filter-btn" data-repo-filter="private">Private</button>
+                </div>
+              </div>
+              <div id="repo-list" class="repo-list"></div>
+            </div>
+
+            <div class="glass-card card-pad">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Languages Touched</div>
+                  <div class="panel-subtitle">Weighted by byte share across active 2026 repos</div>
+                </div>
+              </div>
+              <div id="lang-strip" class="lang-strip"></div>
+              <div id="lang-list" class="lang-list"></div>
+            </div>
+          </div>
+
+          <div class="grid-2 mt-5">
+            <div class="glass-card card-pad">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Commit Vocabulary</div>
+                  <div class="panel-subtitle">Most frequent non-trivial words in public commit headlines</div>
+                </div>
+                <span id="msg-len-pill" class="panel-tag">Avg -- chars</span>
+              </div>
+              <div id="word-cloud" class="pill-cloud"></div>
+            </div>
+
+            <div class="glass-card card-pad">
+              <div class="panel-head">
+                <div>
+                  <div class="panel-title">Shortest &amp; Most Repeated (Public)</div>
+                  <div class="panel-subtitle">Public commit headlines only; private messages are never published</div>
+                </div>
+              </div>
+              <div id="headline-habits" class="streak-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 06: The Roast -->
+      <section id="roast" class="chapter reveal">
+        <div class="container">
+          <div class="chapter-header">
+            <div>
+              <div class="chapter-index">06 / THE ROAST</div>
+              <h2 class="chapter-title">Friendly Bro Verdict</h2>
+              <p class="chapter-desc">Generated strictly from your actual 2026 numbers. No sugarcoating, no emojis, just friendly honesty.</p>
+            </div>
+            <span class="panel-tag">Data-backed</span>
+          </div>
+
+          <div class="glass-card roast-banner">
+            <div class="roast-banner-label">Headline Verdict</div>
+            <div id="roast-headline" class="roast-banner-text">Computing verdict from 2026 activity...</div>
+          </div>
+
+          <div id="roast-grid" class="grid-3 mt-5"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-meta">
+          <div><strong style="color: var(--text-secondary);">Methodology &amp; Privacy:</strong> Totals include public and restricted (private) GitHub contributions for 2026. Private repository names, URLs, descriptions, and commit messages are anonymized or excluded from the published dataset.</div>
+          <div id="footer-generated" class="mono">Source: GitHub GraphQL API via gh CLI</div>
+        </div>
+        <div class="footer-links">
+          <a href="#top">Back to top</a>
+          <a href="data/wrapped-2026.json" target="_blank" rel="noopener noreferrer">wrapped-2026.json</a>
+          <a href="https://github.com/ayushcmd/github-wrapped-2026" target="_blank" rel="noopener noreferrer">Source Repo</a>
+        </div>
+      </div>
+    </footer>
+  </div>
 
   <!-- Floating heatmap tooltip -->
   <div id="heat-tooltip" class="heat-tooltip" role="tooltip"></div>
