@@ -44,10 +44,9 @@ body {
   inset: -4%;
   background: url("../images/dune-horizon.jpg") center 76% / cover no-repeat;
   transform: translate3d(0, 0, 0) scale(1.06);
-  will-change: transform;
-  opacity: 1;
-  filter: contrast(1.06) brightness(1.14);
-  animation: duneBreath 28s ease-in-out infinite alternate;
+  will-change: transform, opacity;
+  opacity: 0.94;
+  animation: duneBreath 24s ease-in-out infinite alternate;
 }
 
 .dune-rim-glow {
@@ -56,26 +55,26 @@ body {
   bottom: -14%;
   width: 96vw;
   height: 58vh;
-  transform: translateX(-50%);
+  transform: translate3d(-50%, 0, 0);
+  will-change: opacity, transform;
   border-radius: 50%;
   background: radial-gradient(
     ellipse 58% 48% at 50% 42%,
-    rgba(232, 174, 96, 0.22) 0%,
-    rgba(168, 106, 48, 0.10) 44%,
+    rgba(232, 174, 96, 0.20) 0%,
+    rgba(168, 106, 48, 0.08) 44%,
     transparent 74%
   );
-  filter: blur(26px);
   animation: rimPulse 14s ease-in-out infinite alternate;
 }
 
 @keyframes duneBreath {
-  0% { filter: contrast(1.05) brightness(1.08); }
-  100% { filter: contrast(1.09) brightness(1.22); }
+  0% { opacity: 0.88; }
+  100% { opacity: 1; }
 }
 
 @keyframes rimPulse {
-  0% { opacity: 0.65; transform: translateX(-50%) scale(0.98); }
-  100% { opacity: 1; transform: translateX(-50%) scale(1.05); }
+  0% { opacity: 0.58; transform: translate3d(-50%, 0, 0) scale(0.98); }
+  100% { opacity: 0.96; transform: translate3d(-50%, 0, 0) scale(1.04); }
 }
 
 /* Canvas sits over the Dune backdrop and behind all UI content */

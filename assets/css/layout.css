@@ -16,8 +16,8 @@
   z-index: var(--z-header);
   height: var(--nav-height);
   background: var(--glass-bg-nav);
-  backdrop-filter: blur(var(--glass-blur-heavy)) saturate(140%);
-  -webkit-backdrop-filter: blur(var(--glass-blur-heavy)) saturate(140%);
+  backdrop-filter: blur(var(--glass-blur-heavy));
+  -webkit-backdrop-filter: blur(var(--glass-blur-heavy));
   border-bottom: 1px solid var(--glass-border-subtle);
 }
 
